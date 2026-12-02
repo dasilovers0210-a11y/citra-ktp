@@ -1,0 +1,27 @@
+PROVINSIBENGKULU
+KOTACURUP
+NIK
+1706096613183828
+Nama
+：GITAPURBA
+TempatTgl Lahir
+：MUKOMUKO,06-09-1966
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+:JL.RASUNA NO.842
+RT/RW
+：024/032
+Kel/Desa
+:SUMBER
+Kecamatan
+：MUKOMUKO
+Agama
+:ISLAM
+StatusPerkawinan:KAWIN
+Pekerjaan
+:JURNALIS
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

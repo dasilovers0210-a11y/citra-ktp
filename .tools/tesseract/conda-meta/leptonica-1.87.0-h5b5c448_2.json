@@ -1,0 +1,485 @@
+{
+    "arch": "x86_64",
+    "build": "h5b5c448_2",
+    "build_number": 2,
+    "build_string": "h5b5c448_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208",
+        "ucrt >=10.0.20348.0",
+        "openjpeg >=2.5.4,<3.0a0",
+        "libjpeg-turbo >=3.2.1,<4.0a0",
+        "libwebp-base >=1.6.0,<2.0a0",
+        "libtiff >=4.7.2,<4.8.0a0",
+        "libpng >=1.6.59,<1.7.0a0",
+        "giflib >=6.1.3,<6.2.0a0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\leptonica-1.87.0-h5b5c448_2",
+    "files": [
+        "Library/bin/convertfilestopdf.exe",
+        "Library/bin/convertfilestops.exe",
+        "Library/bin/convertformat.exe",
+        "Library/bin/convertsegfilestopdf.exe",
+        "Library/bin/convertsegfilestops.exe",
+        "Library/bin/converttopdf.exe",
+        "Library/bin/converttops.exe",
+        "Library/bin/fileinfo.exe",
+        "Library/bin/imagetops.exe",
+        "Library/bin/leptonica-1.87.0.dll",
+        "Library/bin/xtractprotos.exe",
+        "Library/include/leptonica/allheaders.h",
+        "Library/include/leptonica/alltypes.h",
+        "Library/include/leptonica/array.h",
+        "Library/include/leptonica/array_internal.h",
+        "Library/include/leptonica/arrayaccess.h",
+        "Library/include/leptonica/bbuffer.h",
+        "Library/include/leptonica/bilateral.h",
+        "Library/include/leptonica/bmf.h",
+        "Library/include/leptonica/bmfdata.h",
+        "Library/include/leptonica/bmp.h",
+        "Library/include/leptonica/ccbord.h",
+        "Library/include/leptonica/ccbord_internal.h",
+        "Library/include/leptonica/colorfill.h",
+        "Library/include/leptonica/dewarp.h",
+        "Library/include/leptonica/endianness.h",
+        "Library/include/leptonica/environ.h",
+        "Library/include/leptonica/gplot.h",
+        "Library/include/leptonica/hashmap.h",
+        "Library/include/leptonica/heap.h",
+        "Library/include/leptonica/imageio.h",
+        "Library/include/leptonica/jbclass.h",
+        "Library/include/leptonica/leptwin.h",
+        "Library/include/leptonica/list.h",
+        "Library/include/leptonica/morph.h",
+        "Library/include/leptonica/pix.h",
+        "Library/include/leptonica/pix_internal.h",
+        "Library/include/leptonica/ptra.h",
+        "Library/include/leptonica/queue.h",
+        "Library/include/leptonica/rbtree.h",
+        "Library/include/leptonica/readbarcode.h",
+        "Library/include/leptonica/recog.h",
+        "Library/include/leptonica/regutils.h",
+        "Library/include/leptonica/stack.h",
+        "Library/include/leptonica/stringcode.h",
+        "Library/include/leptonica/sudoku.h",
+        "Library/include/leptonica/watershed.h",
+        "Library/lib/cmake/leptonica/LeptonicaConfig-version.cmake",
+        "Library/lib/cmake/leptonica/LeptonicaConfig.cmake",
+        "Library/lib/cmake/leptonica/LeptonicaTargets-release.cmake",
+        "Library/lib/cmake/leptonica/LeptonicaTargets.cmake",
+        "Library/lib/leptonica-1.87.0.lib",
+        "Library/lib/pkgconfig/lept_Release.pc",
+        "etc/conda/test-files/leptonica/0/cmake_test/CMakeLists.txt",
+        "etc/conda/test-files/leptonica/0/cmake_test/CheckFunctions.cmake"
+    ],
+    "fn": "leptonica-1.87.0-h5b5c448_2.conda",
+    "license": "BSD-2-Clause",
+    "link": {
+        "source": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\leptonica-1.87.0-h5b5c448_2",
+        "type": 1
+    },
+    "md5": "cfd7cf1f80244efd6717895831e2ab89",
+    "name": "leptonica",
+    "package_tarball_full_path": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\leptonica-1.87.0-h5b5c448_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/convertfilestopdf.exe",
+                "path_type": "hardlink",
+                "sha256": "f6721e01e1898f6e688c0eb3a9ba88aac864ad846d3ff966de587376393540de",
+                "sha256_in_prefix": "f6721e01e1898f6e688c0eb3a9ba88aac864ad846d3ff966de587376393540de",
+                "size_in_bytes": 11776
+            },
+            {
+                "_path": "Library/bin/convertfilestops.exe",
+                "path_type": "hardlink",
+                "sha256": "edfa4cb3828bff42107a8e5cff6deecd87b65fd8d08a5a3ac0000ec30ba465ac",
+                "sha256_in_prefix": "edfa4cb3828bff42107a8e5cff6deecd87b65fd8d08a5a3ac0000ec30ba465ac",
+                "size_in_bytes": 11264
+            },
+            {
+                "_path": "Library/bin/convertformat.exe",
+                "path_type": "hardlink",
+                "sha256": "f985d2a2050bf21c234d5a5e2a8807dfba5dc5d607f0565eb8b3505e9fd695b6",
+                "sha256_in_prefix": "f985d2a2050bf21c234d5a5e2a8807dfba5dc5d607f0565eb8b3505e9fd695b6",
+                "size_in_bytes": 12800
+            },
+            {
+                "_path": "Library/bin/convertsegfilestopdf.exe",
+                "path_type": "hardlink",
+                "sha256": "dbd2c9330767db7e097dac34112bc27b15f32769f77d42f48f0b5a58f8e03b7e",
+                "sha256_in_prefix": "dbd2c9330767db7e097dac34112bc27b15f32769f77d42f48f0b5a58f8e03b7e",
+                "size_in_bytes": 12800
+            },
+            {
+                "_path": "Library/bin/convertsegfilestops.exe",
+                "path_type": "hardlink",
+                "sha256": "20281e98ec211e07b1b942a61cf730fc4b5a6de9168d9dabd90d2c432f27bb20",
+                "sha256_in_prefix": "20281e98ec211e07b1b942a61cf730fc4b5a6de9168d9dabd90d2c432f27bb20",
+                "size_in_bytes": 12288
+            },
+            {
+                "_path": "Library/bin/converttopdf.exe",
+                "path_type": "hardlink",
+                "sha256": "a37bfcf76f5d1e39f567a2d80cbbd08f66c55092400911086a9b12270c143987",
+                "sha256_in_prefix": "a37bfcf76f5d1e39f567a2d80cbbd08f66c55092400911086a9b12270c143987",
+                "size_in_bytes": 10752
+            },
+            {
+                "_path": "Library/bin/converttops.exe",
+                "path_type": "hardlink",
+                "sha256": "55fea0f04bab709c23c59b779afd17c6aa8835463f41e5076be595d638714a61",
+                "sha256_in_prefix": "55fea0f04bab709c23c59b779afd17c6aa8835463f41e5076be595d638714a61",
+                "size_in_bytes": 11776
+            },
+            {
+                "_path": "Library/bin/fileinfo.exe",
+                "path_type": "hardlink",
+                "sha256": "da1238c4fe19ce817c40345a2fd95dc5166e915f8fabdad0a3108e68449accf7",
+                "sha256_in_prefix": "da1238c4fe19ce817c40345a2fd95dc5166e915f8fabdad0a3108e68449accf7",
+                "size_in_bytes": 10752
+            },
+            {
+                "_path": "Library/bin/imagetops.exe",
+                "path_type": "hardlink",
+                "sha256": "3511855527913ddc2149962da9dcd92fcbb9adc903910ed0839f0e4f4995c213",
+                "sha256_in_prefix": "3511855527913ddc2149962da9dcd92fcbb9adc903910ed0839f0e4f4995c213",
+                "size_in_bytes": 11776
+            },
+            {
+                "_path": "Library/bin/leptonica-1.87.0.dll",
+                "path_type": "hardlink",
+                "sha256": "5f2507b62250a2dcde38fb9536c8b4be03eaa713ed5257383b0a279a41e77d06",
+                "sha256_in_prefix": "5f2507b62250a2dcde38fb9536c8b4be03eaa713ed5257383b0a279a41e77d06",
+                "size_in_bytes": 2715648
+            },
+            {
+                "_path": "Library/bin/xtractprotos.exe",
+                "path_type": "hardlink",
+                "sha256": "5ad8e955593048563c84c2a82ce493b9048f48595ecd227fedeb436d059d77e0",
+                "sha256_in_prefix": "5ad8e955593048563c84c2a82ce493b9048f48595ecd227fedeb436d059d77e0",
+                "size_in_bytes": 15360
+            },
+            {
+                "_path": "Library/include/leptonica/allheaders.h",
+                "path_type": "hardlink",
+                "sha256": "9d7d7ab379a9c88d6d37d440a83f72b2f5dfa53097de3630e2c0288e067f3ef1",
+                "sha256_in_prefix": "9d7d7ab379a9c88d6d37d440a83f72b2f5dfa53097de3630e2c0288e067f3ef1",
+                "size_in_bytes": 262332
+            },
+            {
+                "_path": "Library/include/leptonica/alltypes.h",
+                "path_type": "hardlink",
+                "sha256": "fdbf66ffef386c429c04b6118865d8509ff63d5c0e52949918fe95e64db4ee55",
+                "sha256_in_prefix": "fdbf66ffef386c429c04b6118865d8509ff63d5c0e52949918fe95e64db4ee55",
+                "size_in_bytes": 2333
+            },
+            {
+                "_path": "Library/include/leptonica/array.h",
+                "path_type": "hardlink",
+                "sha256": "f1375e05bc50f0c3fbbd7b84a16fa9cc0247b9066d84af2a691797b86ef8731d",
+                "sha256_in_prefix": "f1375e05bc50f0c3fbbd7b84a16fa9cc0247b9066d84af2a691797b86ef8731d",
+                "size_in_bytes": 4158
+            },
+            {
+                "_path": "Library/include/leptonica/array_internal.h",
+                "path_type": "hardlink",
+                "sha256": "6503883af8155c4e57daad609f8efdccc67d1c64b8ed6f8501cf0adc580d8fb7",
+                "sha256_in_prefix": "6503883af8155c4e57daad609f8efdccc67d1c64b8ed6f8501cf0adc580d8fb7",
+                "size_in_bytes": 5639
+            },
+            {
+                "_path": "Library/include/leptonica/arrayaccess.h",
+                "path_type": "hardlink",
+                "sha256": "3d0c332e2e98ed2d8472a8f45a221a6bf9e75ed0c25f471d8afaf15a5a94017f",
+                "sha256_in_prefix": "3d0c332e2e98ed2d8472a8f45a221a6bf9e75ed0c25f471d8afaf15a5a94017f",
+                "size_in_bytes": 11014
+            },
+            {
+                "_path": "Library/include/leptonica/bbuffer.h",
+                "path_type": "hardlink",
+                "sha256": "3d3143760c038f84c4dd2f486148fd0d0e7b47159ad048451bc59ebb76bb0e98",
+                "sha256_in_prefix": "3d3143760c038f84c4dd2f486148fd0d0e7b47159ad048451bc59ebb76bb0e98",
+                "size_in_bytes": 2731
+            },
+            {
+                "_path": "Library/include/leptonica/bilateral.h",
+                "path_type": "hardlink",
+                "sha256": "a99361ea678f429414f7f6dde4f81079a358f4377f0afa8f58f17aca0253ca30",
+                "sha256_in_prefix": "a99361ea678f429414f7f6dde4f81079a358f4377f0afa8f58f17aca0253ca30",
+                "size_in_bytes": 6649
+            },
+            {
+                "_path": "Library/include/leptonica/bmf.h",
+                "path_type": "hardlink",
+                "sha256": "89331ab053e879e2db260180ee2375d30d3efeddc712d06ae2e4167e4a5e9707",
+                "sha256_in_prefix": "89331ab053e879e2db260180ee2375d30d3efeddc712d06ae2e4167e4a5e9707",
+                "size_in_bytes": 3102
+            },
+            {
+                "_path": "Library/include/leptonica/bmfdata.h",
+                "path_type": "hardlink",
+                "sha256": "5bc51786e285943ed8220a90cf56dc9e44344054cf18a7e95dcf3d9fc9ea8042",
+                "sha256_in_prefix": "5bc51786e285943ed8220a90cf56dc9e44344054cf18a7e95dcf3d9fc9ea8042",
+                "size_in_bytes": 46921
+            },
+            {
+                "_path": "Library/include/leptonica/bmp.h",
+                "path_type": "hardlink",
+                "sha256": "afa2e367d71c29ed83d15bd608fff53bfcdb7e3490f44a3ee2c2c1093e99c087",
+                "sha256_in_prefix": "afa2e367d71c29ed83d15bd608fff53bfcdb7e3490f44a3ee2c2c1093e99c087",
+                "size_in_bytes": 5347
+            },
+            {
+                "_path": "Library/include/leptonica/ccbord.h",
+                "path_type": "hardlink",
+                "sha256": "45015ff3b2e92d8afcc0124da062a351ba2563f5bfbd410adc9cb5dcef158f55",
+                "sha256_in_prefix": "45015ff3b2e92d8afcc0124da062a351ba2563f5bfbd410adc9cb5dcef158f55",
+                "size_in_bytes": 2276
+            },
+            {
+                "_path": "Library/include/leptonica/ccbord_internal.h",
+                "path_type": "hardlink",
+                "sha256": "b98b8eb2b2d79f3aa5b7c94d932e3b0a09a99823c974e278871efffc58b9e5ad",
+                "sha256_in_prefix": "b98b8eb2b2d79f3aa5b7c94d932e3b0a09a99823c974e278871efffc58b9e5ad",
+                "size_in_bytes": 5299
+            },
+            {
+                "_path": "Library/include/leptonica/colorfill.h",
+                "path_type": "hardlink",
+                "sha256": "119b952a9a8c5304aec73214378641b5953147d1c1689e3e4d1453a6fb8acd01",
+                "sha256_in_prefix": "119b952a9a8c5304aec73214378641b5953147d1c1689e3e4d1453a6fb8acd01",
+                "size_in_bytes": 3297
+            },
+            {
+                "_path": "Library/include/leptonica/dewarp.h",
+                "path_type": "hardlink",
+                "sha256": "44fb09a07a1347d635625277eec6969bdc530e51686f5f5fff9b4ef1cc2d9804",
+                "sha256_in_prefix": "44fb09a07a1347d635625277eec6969bdc530e51686f5f5fff9b4ef1cc2d9804",
+                "size_in_bytes": 11415
+            },
+            {
+                "_path": "Library/include/leptonica/endianness.h",
+                "path_type": "hardlink",
+                "sha256": "c71b2262f0414d958ba5773981e77e4ed811233d1595c616b123745acc5aefb3",
+                "sha256_in_prefix": "c71b2262f0414d958ba5773981e77e4ed811233d1595c616b123745acc5aefb3",
+                "size_in_bytes": 237
+            },
+            {
+                "_path": "Library/include/leptonica/environ.h",
+                "path_type": "hardlink",
+                "sha256": "c68c894a79701a54b84d294dff944014680faa828ddfaa2a18352d1e8b220b62",
+                "sha256_in_prefix": "c68c894a79701a54b84d294dff944014680faa828ddfaa2a18352d1e8b220b62",
+                "size_in_bytes": 27654
+            },
+            {
+                "_path": "Library/include/leptonica/gplot.h",
+                "path_type": "hardlink",
+                "sha256": "b39294d84d6a199d5d2d551f51008ef4be3b1b7afd5275666f2e0ee04b7297d5",
+                "sha256_in_prefix": "b39294d84d6a199d5d2d551f51008ef4be3b1b7afd5275666f2e0ee04b7297d5",
+                "size_in_bytes": 3814
+            },
+            {
+                "_path": "Library/include/leptonica/hashmap.h",
+                "path_type": "hardlink",
+                "sha256": "709f971fba7781f4008168c9c637a331d91343b599780986c0d3fe647531d342",
+                "sha256_in_prefix": "709f971fba7781f4008168c9c637a331d91343b599780986c0d3fe647531d342",
+                "size_in_bytes": 7135
+            },
+            {
+                "_path": "Library/include/leptonica/heap.h",
+                "path_type": "hardlink",
+                "sha256": "1cbe49878267244a073eb78ac0d9fb6245ec8f106355ce652eb1bfba19de99e0",
+                "sha256_in_prefix": "1cbe49878267244a073eb78ac0d9fb6245ec8f106355ce652eb1bfba19de99e0",
+                "size_in_bytes": 4287
+            },
+            {
+                "_path": "Library/include/leptonica/imageio.h",
+                "path_type": "hardlink",
+                "sha256": "ef4eb553c800eddc04a767a38b5366427b4573553e37762da0b0e37283545215",
+                "sha256_in_prefix": "ef4eb553c800eddc04a767a38b5366427b4573553e37762da0b0e37283545215",
+                "size_in_bytes": 11518
+            },
+            {
+                "_path": "Library/include/leptonica/jbclass.h",
+                "path_type": "hardlink",
+                "sha256": "afb8e526bc414980bd7f7cccfdcb349190d1ec1a5543282faaf8319889d24d7d",
+                "sha256_in_prefix": "afb8e526bc414980bd7f7cccfdcb349190d1ec1a5543282faaf8319889d24d7d",
+                "size_in_bytes": 7183
+            },
+            {
+                "_path": "Library/include/leptonica/leptwin.h",
+                "path_type": "hardlink",
+                "sha256": "f2b5c3c5ea4d1df590f62476b3cbf421b8a619cd7d2e3d4dd45ee28e1b35dd3b",
+                "sha256_in_prefix": "f2b5c3c5ea4d1df590f62476b3cbf421b8a619cd7d2e3d4dd45ee28e1b35dd3b",
+                "size_in_bytes": 1855
+            },
+            {
+                "_path": "Library/include/leptonica/list.h",
+                "path_type": "hardlink",
+                "sha256": "87ba4e86977664f429477d71b139a14ff7b6d343f101f8d16e8c0772d2b07173",
+                "sha256_in_prefix": "87ba4e86977664f429477d71b139a14ff7b6d343f101f8d16e8c0772d2b07173",
+                "size_in_bytes": 3544
+            },
+            {
+                "_path": "Library/include/leptonica/morph.h",
+                "path_type": "hardlink",
+                "sha256": "64058f10dde70c89ce6065c9f6845b5732760e20790034bd95af79d2d913c38b",
+                "sha256_in_prefix": "64058f10dde70c89ce6065c9f6845b5732760e20790034bd95af79d2d913c38b",
+                "size_in_bytes": 9141
+            },
+            {
+                "_path": "Library/include/leptonica/pix.h",
+                "path_type": "hardlink",
+                "sha256": "43d56aec9f4186654375506f653e6056620dbc31e1caeeb3e3cb204e8008a31e",
+                "sha256_in_prefix": "43d56aec9f4186654375506f653e6056620dbc31e1caeeb3e3cb204e8008a31e",
+                "size_in_bytes": 53665
+            },
+            {
+                "_path": "Library/include/leptonica/pix_internal.h",
+                "path_type": "hardlink",
+                "sha256": "234b7243957940bffc594d5bc47abceee9a67253f455dae61659a71d36226dc8",
+                "sha256_in_prefix": "234b7243957940bffc594d5bc47abceee9a67253f455dae61659a71d36226dc8",
+                "size_in_bytes": 20444
+            },
+            {
+                "_path": "Library/include/leptonica/ptra.h",
+                "path_type": "hardlink",
+                "sha256": "375e63b855fde88eb3b89be56cfa6bdeab0f110b2d9f13858ba3a40cc7e8a714",
+                "sha256_in_prefix": "375e63b855fde88eb3b89be56cfa6bdeab0f110b2d9f13858ba3a40cc7e8a714",
+                "size_in_bytes": 3705
+            },
+            {
+                "_path": "Library/include/leptonica/queue.h",
+                "path_type": "hardlink",
+                "sha256": "7a0aafe30e528e148f335c8b319e6f38982c521a0ff3a7c365e3fb93b3886914",
+                "sha256_in_prefix": "7a0aafe30e528e148f335c8b319e6f38982c521a0ff3a7c365e3fb93b3886914",
+                "size_in_bytes": 3435
+            },
+            {
+                "_path": "Library/include/leptonica/rbtree.h",
+                "path_type": "hardlink",
+                "sha256": "b1fa73a1ff5a769c3ac1ba254e282b8c2ac0b0bf31e623ab91dce38fd256fa8c",
+                "sha256_in_prefix": "b1fa73a1ff5a769c3ac1ba254e282b8c2ac0b0bf31e623ab91dce38fd256fa8c",
+                "size_in_bytes": 3696
+            },
+            {
+                "_path": "Library/include/leptonica/readbarcode.h",
+                "path_type": "hardlink",
+                "sha256": "6934b5c2e7d11639909e8a68eb1bd876613762c11ebf506cf9b765f194ef00cc",
+                "sha256_in_prefix": "6934b5c2e7d11639909e8a68eb1bd876613762c11ebf506cf9b765f194ef00cc",
+                "size_in_bytes": 11698
+            },
+            {
+                "_path": "Library/include/leptonica/recog.h",
+                "path_type": "hardlink",
+                "sha256": "18568150c46d0a4b471bca3b26f7744bdd895ac456c85b1b5cb0fc243437af2f",
+                "sha256_in_prefix": "18568150c46d0a4b471bca3b26f7744bdd895ac456c85b1b5cb0fc243437af2f",
+                "size_in_bytes": 15486
+            },
+            {
+                "_path": "Library/include/leptonica/regutils.h",
+                "path_type": "hardlink",
+                "sha256": "5ca36792608691a68dddfb784b4072c3f570b3a35e096b70a2cc46f98d94cbb1",
+                "sha256_in_prefix": "5ca36792608691a68dddfb784b4072c3f570b3a35e096b70a2cc46f98d94cbb1",
+                "size_in_bytes": 6259
+            },
+            {
+                "_path": "Library/include/leptonica/stack.h",
+                "path_type": "hardlink",
+                "sha256": "e58360890164679417191a50cce97de53d8402d9b804bea136a173fa420ccd52",
+                "sha256_in_prefix": "e58360890164679417191a50cce97de53d8402d9b804bea136a173fa420ccd52",
+                "size_in_bytes": 3147
+            },
+            {
+                "_path": "Library/include/leptonica/stringcode.h",
+                "path_type": "hardlink",
+                "sha256": "a125a55b46bb2b3c4b1fafdb7c1074ce71a25cd54f7487a5380f0f8ae48c0005",
+                "sha256_in_prefix": "a125a55b46bb2b3c4b1fafdb7c1074ce71a25cd54f7487a5380f0f8ae48c0005",
+                "size_in_bytes": 2864
+            },
+            {
+                "_path": "Library/include/leptonica/sudoku.h",
+                "path_type": "hardlink",
+                "sha256": "7e79053c5298f19ffafe40995f8838872e639a0a6677c6af0c6825d364efabc2",
+                "sha256_in_prefix": "7e79053c5298f19ffafe40995f8838872e639a0a6677c6af0c6825d364efabc2",
+                "size_in_bytes": 3357
+            },
+            {
+                "_path": "Library/include/leptonica/watershed.h",
+                "path_type": "hardlink",
+                "sha256": "3428bcacbd361395195203944e16ec5dcd419d38b5438f4a80354101c875229c",
+                "sha256_in_prefix": "3428bcacbd361395195203944e16ec5dcd419d38b5438f4a80354101c875229c",
+                "size_in_bytes": 3530
+            },
+            {
+                "_path": "Library/lib/cmake/leptonica/LeptonicaConfig-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "56eb21efb5ee8c881ad9699cff37ab6e748314fa964ab53b6b643cbe3ca035ae",
+                "sha256_in_prefix": "56eb21efb5ee8c881ad9699cff37ab6e748314fa964ab53b6b643cbe3ca035ae",
+                "size_in_bytes": 397
+            },
+            {
+                "_path": "Library/lib/cmake/leptonica/LeptonicaConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "01372dfb4fd7ea2585c492a3342b89b97412a5e1b326fbd5c1dc4c9db625416e",
+                "sha256_in_prefix": "01372dfb4fd7ea2585c492a3342b89b97412a5e1b326fbd5c1dc4c9db625416e",
+                "size_in_bytes": 2290
+            },
+            {
+                "_path": "Library/lib/cmake/leptonica/LeptonicaTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "8b91a7abb1bff8bdfc39797c6edbc818cc3ab2efe46f11f950d78fce38d6da46",
+                "sha256_in_prefix": "8b91a7abb1bff8bdfc39797c6edbc818cc3ab2efe46f11f950d78fce38d6da46",
+                "size_in_bytes": 1004
+            },
+            {
+                "_path": "Library/lib/cmake/leptonica/LeptonicaTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "d039a5be3b27361cc28014c45c4c2fe0244c82531a055109ff45888f3a0fa0c0",
+                "sha256_in_prefix": "d039a5be3b27361cc28014c45c4c2fe0244c82531a055109ff45888f3a0fa0c0",
+                "size_in_bytes": 4094
+            },
+            {
+                "_path": "Library/lib/leptonica-1.87.0.lib",
+                "path_type": "hardlink",
+                "sha256": "754c7b9cb0f7fa43236ae2080ab13460948f7263f100a6f07c8879a6460aeccb",
+                "sha256_in_prefix": "754c7b9cb0f7fa43236ae2080ab13460948f7263f100a6f07c8879a6460aeccb",
+                "size_in_bytes": 602912
+            },
+            {
+                "_path": "Library/lib/pkgconfig/lept_Release.pc",
+                "path_type": "hardlink",
+                "sha256": "fc155f9358ee3743e5b400bde5f3408d3a37f7bb2f5bdd24e7977da86b94b6b0",
+                "sha256_in_prefix": "85ab103aa77f6cd7431464eb14cd035dabecda377314bdbd7a8fbc95d7b7437c",
+                "size_in_bytes": 474
+            },
+            {
+                "_path": "etc/conda/test-files/leptonica/0/cmake_test/CMakeLists.txt",
+                "path_type": "hardlink",
+                "sha256": "3d08c57b8b4f812ee453af31fd89d20bbcf4f7e4cd251c78b44dcbc5e52202c8",
+                "sha256_in_prefix": "3d08c57b8b4f812ee453af31fd89d20bbcf4f7e4cd251c78b44dcbc5e52202c8",
+                "size_in_bytes": 895
+            },
+            {
+                "_path": "etc/conda/test-files/leptonica/0/cmake_test/CheckFunctions.cmake",
+                "path_type": "hardlink",
+                "sha256": "9248d618584c0b1b6994ff2f34464658b64319af2dfbdd08042a2e2e7c92f84f",
+                "sha256_in_prefix": "9248d618584c0b1b6994ff2f34464658b64319af2dfbdd08042a2e2e7c92f84f",
+                "size_in_bytes": 2591
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "fed6e72a8414f9af148e32685b3cc4be5a371fe99c8f180e0bbd30e454e2bc89",
+    "size": 1458387,
+    "subdir": "win-64",
+    "timestamp": 1794327095,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/leptonica-1.87.0-h5b5c448_2.conda",
+    "version": "1.87.0"
+}

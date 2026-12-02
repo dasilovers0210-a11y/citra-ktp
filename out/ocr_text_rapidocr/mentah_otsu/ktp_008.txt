@@ -1,0 +1,25 @@
+PROVINSI K
+KOT
+:642203730
+NIK
+:MADE PURBA
+Nam1s
+:KUTAIKARTANEGA
+TempatTgi Lahir
+:PEREMPUAN
+Jenis Keiamin
+:JL.GATOTSUBROTO
+Alamat
+:016/090
+RTIRW
+:SUKOREJO
+Kel/Desa
+:KUTAIKARTANEGAR
+Kecamatan
+:ISLAM
+Agama
+StatusPerkawinani:CERAiMATI
+:DOSEN
+Pekerjaan
+Kewarganegaraan:WNi
+FUMURHOUP

@@ -1,0 +1,27 @@
+PROVINSIKALIMANTANBA
+KOTAMEMPAWAH
+NIK
+6110026110942719
+Nama
+:EKOHARAHAP
+Tempat/Tgl Lahir
+：MEMPAWAH.10-02-1961
+JenisKelamin
+LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.AHMADYANINO.226
+RT/RW
+：095/065
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:SINGKAWANG
+Agama
+:ISLAM
+StatusPerkawinan:KAWIN
+Pekerjaan
+:PETANI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

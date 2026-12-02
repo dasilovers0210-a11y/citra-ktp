@@ -1,0 +1,27 @@
+PROVINSISULAWESISEL
+KOTAMAROS
+NIK
+7311039194564221
+Nama
+Tempat/Tgl Lahir
+:YUDOHARAHAP
+Jenis Kelamin
+:PALU,11-03-1991
+Alamat
+:PEREMPUAN
+Gol.Darah:A
+:JL.THAMRIN NO.509
+RT/RW
+：055/076
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+Agama
+：MAKASSAR
+:ISLAM
+Status Perkawinan:KAWIN
+Pekerjaan
+Kewarganegaraan :WNI
+:SENIMAN
+Berlaku Hingga
+:SEUMUR HIDUP

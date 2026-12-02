@@ -1,0 +1,27 @@
+PROVINSIGORONTAL
+KOTATILAMUTA
+NIK
+：7515097916384287
+Nama
+:HENDRAMANIK
+TempatTgl Lahir
+：GORONTALO,15-09-1979
+JenisKelamin
+:PEREMPUAN
+Alamat
+Gol.Darah:AB
+:JL.GATOTSUBROTONO.251
+RT/RW
+：009/048
+Kel/Desa
+:BENOWO
+Kecamatan
+：TILAMUTA
+Agama
+:ISLAM
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

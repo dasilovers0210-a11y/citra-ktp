@@ -1,0 +1,9 @@
+﻿perbandingan,CER A (%),CER B (%),selisih (poin %),p-value,lebih baik
+Binarisasi Sauvola pada citra grayscale (baseline),63.69,15.31,-48.38,4.81e-18,Grayscale + Sauvola
+Prapemrosesan tanpa binarisasi,63.69,3.51,-60.17,3.9e-18,Prapemrosesan
+Binarisasi Otsu setelah prapemrosesan,3.51,9.6,6.08,5.95e-17,Prapemrosesan
+Binarisasi Sauvola setelah prapemrosesan,3.51,9.65,6.14,4.47e-17,Prapemrosesan
+Otsu vs Sauvola (setelah prapemrosesan),9.6,9.65,0.05,0.445,Prapemrosesan + Otsu
+Prapemrosesan vs citra bersih,3.51,2.85,-0.66,0.0298,Bersih (kontrol)
+Binarisasi Otsu pada citra grayscale (baseline),63.69,65.02,1.33,0.000576,Baseline (grayscale)
+Otsu vs Sauvola (citra grayscale),65.02,15.31,-49.71,5.11e-18,Grayscale + Sauvola

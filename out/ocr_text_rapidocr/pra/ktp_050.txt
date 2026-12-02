@@ -1,0 +1,27 @@
+PROVINSIACEH
+KOTALANGSA
+NIK
+：1123070083400602
+Nama
+:FITRINASUTION
+TempatTgl Lahir
+:BANDAACEH.23-07-2000
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+：JL.AHMADYANINO.607
+RT/RW
+：038/070
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:SABANG
+Agama
+:BUDDHA
+Status Perkawinan:KAWIN
+Pekerjaan
+:PEDAGANG
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

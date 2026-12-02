@@ -1,0 +1,26 @@
+PROVINSI SUMATERA BAR
+KOTA SOLOK
+2099659659902031:
+NIK
+Nama
+:TA PASARIBU
+Tompat/igl Lahir
+：PADANG PANJANG,0206-1963
+Gol. Darah : B
+Janis Kelamin
+:LAKHLAKI
+Alamat
+:JL.AHMADYAN1NO.187
+RT/RW
+:011/007
+KelDesa
+:WROTTEN
+Kecamatan
+:PADANG PANJANG
+：KONGHUCU
+Agama
+Status Perkawrinan:KAWN
+Pekerjaan
+:PETANI
+Kewargaregaraan : wNi
+:SEUMURHIDUP

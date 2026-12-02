@@ -1,0 +1,27 @@
+PROVINSIJAWATIMUE
+KOTASURABAYA
+NIK
+:3415039587574011
+Nama
+:HENDRASANTOSO
+Tempat/Tgl Lahir
+:MALANG,15-03-1995
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.RASUNANO.474
+RT/RW
+：091/041
+Kel/Desa
+：BENOWO
+Kecamatan
+:KEDIRI
+Agama
+:KRISTEN
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:INSINYUR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,27 @@
+PROVINSIPAPUABARA
+KOTAMANOKWARI
+NIK
+:9426066837530329
+Nama
+:MADEPERMANA
+Tempat/Tgl Lahir
+：FAKFAK,26-06-1968
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:0
+Alamat
+:JL.SUDIRMANNO.409
+RT/RW
+：038/018
+Kel/Desa
+：WIROTTEN
+Kecamatan
+：RAJAAMPAT
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PENGACARA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

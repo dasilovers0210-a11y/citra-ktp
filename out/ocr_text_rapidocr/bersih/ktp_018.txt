@@ -1,0 +1,27 @@
+PROVINSLKALIMANTANTI
+KOTATENGGARONG
+NIK
+:6403126238295128
+Nama
+:TIASIHALOHO
+Tempat/Tgl Lahir
+：BALIKPAPAN,03-12-1962
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.SUDIRMANNO.906
+RT/RW
+：036/059
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+:TENGGARONG
+Agama
+:HINDU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PNS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

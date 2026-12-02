@@ -1,0 +1,8 @@
+﻿Skenario,PSNR rata-rata (dB),Std (dB),Min (dB),Maks (dB),n
+Mentah (terdegradasi),9.69,1.21,7.11,14.64,100
+Mentah + Otsu,4.26,1.12,2.14,8.53,100
+Mentah + Sauvola,9.89,2.39,8.22,15.59,100
+Prapemrosesan,17.45,1.32,11.9,19.95,100
+Prapemrosesan + Otsu,13.55,0.85,11.74,15.5,100
+Prapemrosesan + Sauvola,14.18,0.41,13.17,15.31,100
+Bersih (kontrol),-,-,-,-,100

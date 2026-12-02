@@ -1,0 +1,27 @@
+PROVINSIJAWABARA
+KOTABANDUNG
+NIK
+：3125070017481296
+Nama
+:AHMADSIAHAAN
+TempatTgl Lahir
+:CIREBON.25-07-2000
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.GATOTSUBROTONO.753
+RT/RW
+:086/085
+Kel/Desa
+:WIROTTEN
+Kecamatan
+:BEKASI
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:DOKTER
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

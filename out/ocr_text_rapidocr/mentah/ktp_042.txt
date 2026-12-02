@@ -1,0 +1,27 @@
+PROVINSIPAPUA
+KOTAMANOKWARI
+NIK
+9112026843050610
+Nama
+TempatTglLahir
+:HAFIZNAPITUPULU
+Jenis Kelamin
+：FAKFAK,12-02-1968
+Alamat
+：LAKH-LAKI
+Gol.Darah:B
+RT/RW
+:JL.RASUNANO.365
+Kel/Desa
+：026/018
+:WIROTTEN
+Kecamatan
+Agama
+:MERAUKE
+StatusPerkawinan:KAwIN
+:KRISTEN
+Pekerjaan
+Kewarganegaraan:WNI
+:PNS
+Berlaku Hingga
+：SEUMURHIDUP

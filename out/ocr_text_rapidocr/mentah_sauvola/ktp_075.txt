@@ -1,0 +1,26 @@
+PROVINSI RIAU
+KOTA SIAK
+:1415027649650540
+NIK
+:CITRAHIDAYAT
+Nama
+：SIAK,16-02-1976
+TempatTgl Lahir
+Gol.Darah:B
+:PEREMPUAN
+Jenis Keiamin
+:JL.RASUNA NO.381
+Alamat
+：043/013
+RT/RW
+Kel/Desa
+：BANYUWANGI
+:BATAM
+Kecamatan
+:HNDU
+Agamia
+StatusPerkawinan:KAwN
+:TNVPOLRI
+Pokerjaan
+Kewarganegaraan :WNi
+REUMURHDUP

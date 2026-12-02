@@ -1,0 +1,27 @@
+PROVINSISUMATERASEL
+KOTAPRABUMULIH
+NIK
+1616060298329677
+Nama
+:ERNIRIZKI
+Tempat/Tgl Lahir
+:BANYUASIN,16-06-2002
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.RASUNA NO.636
+RT/RW
+：062/034
+Kel/Desa
+:WIROTTEN
+Kecamatan
+：PAGARALAM
+Agama
+：KONGHUCU
+StatusPerkawinan:KAwIN
+Pekerjaan
+:DOSEN
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,27 @@
+PROVINSISULAWESISELA
+KOTAPALU
+NIK
+：7330018925400581
+Nama
+:ADIPASARIBU
+Tempat/Tgl Lahir
+:MAROS.30-01-1989
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.RASUNA NO.212
+RT/RW
+：064/010
+Kel/Desa
+:SUMBER
+Kecamatan
+:GOWA
+Agama
+:KATHOLIK
+StatusPerkawinan:CERAI MATI
+Pekerjaan
+:JURNALIS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

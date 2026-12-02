@@ -1,0 +1,27 @@
+PROVINSIRIAU
+KOTATANJUNGPINAN
+NIK
+：1410098715201346
+Nama
+:VINASIHOMBING
+TempatTgl Lahir
+：PEKANBARU,10-09-1987
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.SUDIRMANNO.116
+RT/RW
+：057/073
+Kel/Desa
+:SUMBER
+Kecamatan
+：TANJUNGPINANG
+Agama
+:KRISTEN
+StatusPerkawinan:CERAl MATI
+Pekerjaan
+:SENIMAN
+Kewarganegaraan:WNI
+Berlaku Hingga
+：SEUMURHIDUP

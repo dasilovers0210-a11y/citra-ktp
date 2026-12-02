@@ -1,0 +1,27 @@
+PROVINSLNUSATENGGARA
+KOTA ENDE
+NIK
+:5324067306385416
+Nama
+:CITRAHARAHAP
+Tempat/Tgl Lahir
+：FLORES,24-06-1973
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:B
+Alamat
+:JL.SUDIRMANNO.131
+RT/RW
+：020/097
+Kel/Desa
+：SUKOREJO
+Kecamatan
+:SUMBAWABESAR
+Agama
+:KRISTEN
+StatusPerkawinan:KAwIN
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

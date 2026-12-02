@@ -1,0 +1,27 @@
+PROVINSLNUSATENGGARA
+KOTAKUPANG
+NIK
+6655E956h99020E5:
+Nama
+:ERNIKUSUMA
+Tempat/Tgl Lahir
+：KUPANG,02-06-1964
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:0
+Alamat
+:JL.HRRASUNA NO.5
+RT/RW
+：082/023
+Kel/Desa
+:SUMBER
+Kecamatan
+:KUPANG
+Agama
+:KRISTEN
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

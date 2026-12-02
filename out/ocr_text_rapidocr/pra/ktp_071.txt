@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTAKUPANG
+NIK
+：5304097340870018
+Nama
+:SITISITANGGANG
+Tempat/Tgl Lahir
+:ALOR,04-09-1973
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+:JL.SUDIRMANNO.627
+RTIRW
+：098/003
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+:FLORES
+Agama
+:KATHOLIK
+StatusPerkawinan:KAwIN
+Pekerjaan
+:NELAYAN
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

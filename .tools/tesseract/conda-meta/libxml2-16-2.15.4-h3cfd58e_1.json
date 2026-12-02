@@ -1,0 +1,77 @@
+{
+    "arch": "x86_64",
+    "build": "h3cfd58e_1",
+    "build_number": 1,
+    "build_string": "h3cfd58e_1",
+    "channel": "conda-forge",
+    "constrains": [
+        "libxml2 2.15.4"
+    ],
+    "depends": [
+        "icu >=78.3,<79.0a0",
+        "libiconv >=1.18,<2.0a0",
+        "liblzma >=5.8.3,<6.0a0",
+        "libzlib >=1.3.2,<2.0a0",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-16-2.15.4-h3cfd58e_1",
+    "files": [
+        "Library/bin/libxml2.dll",
+        "etc/conda/activate.d/libxml2-split_activate.bat",
+        "etc/conda/activate.d/libxml2-split_activate.ps1",
+        "etc/conda/activate.d/libxml2-split_activate.sh"
+    ],
+    "fn": "libxml2-16-2.15.4-h3cfd58e_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-16-2.15.4-h3cfd58e_1",
+        "type": 1
+    },
+    "md5": "69b4a6c50e1cb5865648e039da8e5c12",
+    "name": "libxml2-16",
+    "package_tarball_full_path": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-16-2.15.4-h3cfd58e_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/libxml2.dll",
+                "path_type": "hardlink",
+                "sha256": "5955b2406eb7c3510a74dd794550a740b0d61e89f7159c102b59d3d58fa10ed5",
+                "sha256_in_prefix": "5955b2406eb7c3510a74dd794550a740b0d61e89f7159c102b59d3d58fa10ed5",
+                "size_in_bytes": 1221632
+            },
+            {
+                "_path": "etc/conda/activate.d/libxml2-split_activate.bat",
+                "path_type": "hardlink",
+                "sha256": "3690e84ed1db2ff745b53b5f05f9be7cebe9a945bbaeb493384dc08603195526",
+                "sha256_in_prefix": "3690e84ed1db2ff745b53b5f05f9be7cebe9a945bbaeb493384dc08603195526",
+                "size_in_bytes": 384
+            },
+            {
+                "_path": "etc/conda/activate.d/libxml2-split_activate.ps1",
+                "path_type": "hardlink",
+                "sha256": "25974603c2a3c7c8c1bc3f7263172087a7429a46cb3272e2568fca8b8a996ffb",
+                "sha256_in_prefix": "25974603c2a3c7c8c1bc3f7263172087a7429a46cb3272e2568fca8b8a996ffb",
+                "size_in_bytes": 335
+            },
+            {
+                "_path": "etc/conda/activate.d/libxml2-split_activate.sh",
+                "path_type": "hardlink",
+                "sha256": "3474f8848d4b08389f7da9a5ac0fba93dd9947df1aea5d1e98371a13e71cdaf6",
+                "sha256_in_prefix": "3474f8848d4b08389f7da9a5ac0fba93dd9947df1aea5d1e98371a13e71cdaf6",
+                "size_in_bytes": 903
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "819c4edd7b7bcfa9461aeccb56c0a7e9fa7c251163333e64222c142499822958",
+    "size": 515690,
+    "subdir": "win-64",
+    "timestamp": 1791465669,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/libxml2-16-2.15.4-h3cfd58e_1.conda",
+    "version": "2.15.4"
+}

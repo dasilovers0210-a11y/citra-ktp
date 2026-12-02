@@ -1,0 +1,27 @@
+PROVINSIPAPUABARA
+KOTAMANOKWARI
+NIK
+5849659569106046:
+Nama
+:ADIFAUZI
+Tempat/Tgl Lahir
+：SORONG,09-01-1969
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.AHMADYANINO.520
+RT/RW
+：072/055
+Kel/Desa
+：SUKOREJO
+Kecamatan
+：KAIMANA
+Agama
+:HINDU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:SENIMAN
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

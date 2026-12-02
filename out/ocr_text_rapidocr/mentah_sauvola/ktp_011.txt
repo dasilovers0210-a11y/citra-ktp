@@ -1,0 +1,27 @@
+PROVINSI ACEH
+KOTA LANGSA
+NIK
+:1101088748225164
+Narma
+Tempat/Tgi Lahir
+:BIANCASNOMBING
+JenisKelamin
+：LANGSA,01-08-1987
+Aiamat
+:LAKILAKI
+:JL.THAMRN NO.247
+Gol. Darah : AB
+RT/RW
+Kel/Desn
+:065/054
+Kecamatan
+：SUKOREJO
+Agama
+:LHOKSEUMAWE
+Status Perkawiran:KAWN
+:SLAM
+Pekerjaan
+Kewarganegaraan : WN!
+:AKUNTAN
+Berlaku Hingga
+:SEUMUR HIOUP

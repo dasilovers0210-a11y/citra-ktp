@@ -1,0 +1,27 @@
+PROVINSLKALIMANTANSEL
+KOTABANJARMASIN
+NIK
+9h699h61599062E9:
+Nama
+:FITRIKHALID
+Tempat/Tgl Lahir
+：PELAIHARI,29-06-1965
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:B
+Alamat
+:JL.THAMRINNO.375
+RT/RW
+：025/097
+Kel/Desa
+：BENOWO
+Kecamatan
+：PELAIHARI
+Agama
+：KATHOLIK
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PNS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

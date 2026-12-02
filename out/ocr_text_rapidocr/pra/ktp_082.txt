@@ -1,0 +1,27 @@
+PROVINSIGORONTAL
+KOTALIMBOTO
+NIK
+：7510068270095228
+Nama
+:UMARBATUBARA
+TempatTgl Lahir
+：GORONTALO,10-06-1982
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+：JL.THAMRINNO.110
+RT/RW
+：029/036
+Kel/Desa
+:BENOWO
+Kecamatan
+:GORONTALO
+Agama
+:KRISTEN
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:SENIMAN
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

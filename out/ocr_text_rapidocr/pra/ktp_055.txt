@@ -1,0 +1,27 @@
+PROVINSIJAWATIMUR
+KOTAMOJOKERTO
+NIK
+：3410100246493261
+Nama
+:INDAHKHALID
+Tempat/Tgl Lahir
+:MALANG,10-10-2002
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+：JL.AHMADYANINO.302
+RT/RW
+:018/095
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:SIDOARJO
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAlMATI
+Pekerjaan
+:PNS
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

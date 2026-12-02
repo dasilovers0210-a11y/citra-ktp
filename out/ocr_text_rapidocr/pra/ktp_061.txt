@@ -1,0 +1,26 @@
+PROVINSISUMATERABA
+KOTAPADANG
+NIK
+Nama
+:MIKAHAKIM
+Tempat/Tgl Lahir
+：SOLOK,01-10-1993
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+：JL.THAMRIN NO.399
+RT/RW
+072/094
+Kel/Desa
+:WIROTTEN
+Kecamatan
+PADANG
+Agama
+:HINDU
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMUR HIDUP

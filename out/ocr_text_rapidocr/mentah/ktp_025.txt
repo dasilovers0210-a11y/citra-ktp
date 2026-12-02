@@ -1,0 +1,27 @@
+PROVINSIBANTEN
+KOTACILEGON
+NIK
+：3524067177472445
+Nama
+Tempat/Tgl Lahir
+：HAFIZSITANGGANG
+JenisKelamin
+:SERANG,24-06-1971
+Alamat
+:PEREMPUAN
+Gol.Darah:AB
+:JL.SUDIRMANNO.936
+RT/RW
+：036/020
+Kel/Desa
+：BANYUWANGI
+Kecamatan
+Agama
+：LEBAK
+Status Perkawinan:CERAIHIDUP
+:KONGHUCU
+Pekerjaan
+Kewarganegaraan :WNI
+:TNVPOLRI
+Berlaku Hingga
+:SEUMURHIDUP

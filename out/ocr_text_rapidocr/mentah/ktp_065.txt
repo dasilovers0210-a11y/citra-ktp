@@ -1,0 +1,27 @@
+PROVINSIDIYOGYAKA
+KOTAYOGYAKARTA
+NIK
+：3303057585691455
+Nama
+TempatTgl Lahir
+:INTANFAUZI
+Jenis Kelamin
+：SLEMAN.03-05-1975
+Alamat
+:LAKI-LAKI
+Gol.Darah:AB
+:JL.RASUNA NO.21
+RT/RW
+：013/040
+Kel/Desa
+:SUKOREJO
+Kecamatan
+Agama
+:SLEMAN
+StatusPerkawinan:CERAIMATI
+:ISLAM
+Pekerjaan
+Kewarganegaraan :WNI
+:WIRASWASTA
+Berlaku Hingga
+:SEUMURHIDUP

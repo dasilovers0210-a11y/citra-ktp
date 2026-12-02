@@ -1,0 +1,27 @@
+PROVINSIMALUKU
+KOTA NAMLEA
+NIK
+:8109050402206926
+TUEN
+:CITRAKUSUMA
+Tempat/Tgl Lahtr
+:TUAL,09-05-2004
+Jenis Kelamin
+:LAKHLAK!
+Alamat
+Gol.Darah : 0
+: JL. THAMRN NO.979
+RT/RW
+:039/040
+KeivDesa
+:MUMBULSARI
+Kecamatan
+:MASOHI
+Agama
+:KRISTEN
+Status Perkawinan:KAWN
+Pekerjaan
+: PELAJAR
+Kewarganegaraan : WNi
+Berlaku Hingga
+:SEUMURHDUP

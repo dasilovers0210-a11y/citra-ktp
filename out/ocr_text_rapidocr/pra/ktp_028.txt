@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTAKUPANG
+NIK
+：5307038847601938
+Nama
+:ZARATAMBUNAN
+Tempat/Tgl Lahir
+:FLORES.07-03-1988
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.SUDIRMANNO.468
+RT/RW
+：035/057
+Kel/Desa
+:BENOWO
+Kecamatan
+:KUPANG
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+：PENGACARA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

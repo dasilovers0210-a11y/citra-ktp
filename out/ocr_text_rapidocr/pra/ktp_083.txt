@@ -1,0 +1,27 @@
+PROVINSISULAWESITENG
+KOTAMUNA
+NIK
+：7410026517439055
+Nama
+:INTANSARAGIH
+Tempat/Tgl Lahir
+：MUNA,10-02-1965
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:O
+Alamat
+:JL.RASUNA NO.216
+RT/RW
+：005/012
+Kel/Desa
+:MUMBULSARI
+Kecamatan
+:KENDARI
+Agama
+:KONGHUCU
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:DOSEN
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

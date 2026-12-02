@@ -1,0 +1,27 @@
+PROVINSIBALI
+KOTAGIANYAR
+NIK
+：5115108752578622
+Nama
+：DIMASSITANGGANG
+TempatTgl Lahir
+：BADUNG,15-10-1987
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:O
+Alamat
+：JL.SUDIRMANNO.156
+RTIRW
+：085/035
+Kel/Desa
+:SUKOREJO
+Kecamatan
+：GIANYAR
+Agama
+:BUDDHA
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PETANI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

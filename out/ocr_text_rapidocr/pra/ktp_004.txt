@@ -1,0 +1,27 @@
+PROVINSIJAWABARA
+KOTABEKASI
+NIK
+3101099167621910
+Nama
+:WIRANURROCHMAN
+Tempat/TglLahir
+：BANDUNG,01-09-1991
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:B
+Alamat
+:JL.RASUNA NO.205
+RT/RW
+：073/080
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:SUKABUMI
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+：KARYAWANSWASTA
+Kewarganegaraan:wNi
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,10 @@
+prefix=C:/HomeWork/PCD/UAS/.tools/tesseract/Library
+exec_prefix=C:/HomeWork/PCD/UAS/.tools/tesseract/Library
+libdir=C:/HomeWork/PCD/UAS/.tools/tesseract/Library/lib
+includedir=C:/HomeWork/PCD/UAS/.tools/tesseract/Library/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.2.1
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

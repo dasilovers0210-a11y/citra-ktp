@@ -1,0 +1,27 @@
+PROVINSLACEH
+KOTAJANTHO
+NIK
+E492649659600811:
+Nama
+:WAWANSITORUS
+Tempat/Tgl Lahir
+:JANTHO,30-09-1983
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.HRRASUNANO.995
+RT/RW
+：098/016
+Kel/Desa
+：SUMBER
+Kecamatan
+:SABANG
+Agama
+:HINDU
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:INSINYUR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

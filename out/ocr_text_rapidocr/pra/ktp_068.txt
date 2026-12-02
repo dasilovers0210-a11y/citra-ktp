@@ -1,0 +1,26 @@
+PROVINSIPAPUABARA
+KOTAMANOKWARI
+NIK
+Nama
+:ADIFAUZI
+TempatTgl Lahir
+:SORONG,09-01-1969
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+：JL.AHMADYANINO.520
+RT/RW
+：072/055
+Kel/Desa
+:SUKOREJO
+Kecamatan
+：KAIMANA
+Agama
+:HINDU
+StatusPerkawinan:CERAlMATI
+Pekerjaan
+:SENIMAN
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

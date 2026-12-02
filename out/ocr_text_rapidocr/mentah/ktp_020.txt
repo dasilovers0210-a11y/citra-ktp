@@ -1,0 +1,27 @@
+PROVINSIBALI
+KOTASINGARAJA
+NIK
+：5120126187664271
+Nama
+:JAMATURNIP
+Tempat/Tgl Lahir
+：DENPASAR,20-12-1961
+Gol.Darah:A
+JenisKelamin
+:PEREMPUAN
+Alamat
+:JL.RASUNA NO.340
+RT/RW
+：082/046
+Kel/Desa
+：BANYUWANGI
+Kecamatan
+：KLUNGKUNG
+Agama
+:HINDU
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:JURNALIS
+Kewarganegaraan:WNI
+BerlakuHingga
+:SEUMURHIDUP

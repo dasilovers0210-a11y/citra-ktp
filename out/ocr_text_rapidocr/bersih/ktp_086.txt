@@ -1,0 +1,27 @@
+PROVINSIPAPUABARA
+KOTAFAKFAK
+NIK
+: 9414066946073927
+Nama
+:XENAHARAHAP
+Tempat/Tgl Lahir
+:FAKFAK,14-06-1969
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.THAMRIN NO.54
+RT/RW
+：004/050
+Kel/Desa
+:SUKOREJO
+Kecamatan
+：RAJAAMPAT
+Agama
+:ISLAM
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:GURU
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

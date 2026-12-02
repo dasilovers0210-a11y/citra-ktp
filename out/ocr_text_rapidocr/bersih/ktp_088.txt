@@ -1,0 +1,27 @@
+PROVINSILAMPUNG
+KOTA TULANGBAWAN
+NIK
+:1827069737395073
+Nama
+:GITASIREGAR
+Tempat/Tgl Lahir
+：METRO,27-06-1997
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.RASUNANO.15
+RT/RW
+：063/013
+Kel/Desa
+：SUMBER
+Kecamatan
+:METRO
+Agama
+:HINDU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:ARSITEK
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

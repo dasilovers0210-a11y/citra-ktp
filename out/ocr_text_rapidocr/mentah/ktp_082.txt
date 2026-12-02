@@ -1,0 +1,27 @@
+PROVINSIGORONTA
+KOTALIMBOTO
+NIK
+:7510068270095228
+Nama
+Tempat/Tgl Lahir
+:UMARBATUBARA
+JenisKelamin
+：GORONTALO,10-06-1982
+Alamat
+:PEREMPUAN
+：JL.THAMRINNO.110
+Gol.Darah:A
+RT/RW
+Kel/Desa
+：029/036
+Kecamatan
+:BENOWO
+Agama
+:GORONTALO
+StatusPerkawinan:CERAIHIDUP
+:KRISTEN
+Pekerjaan
+Kewarganegaraan:WNI
+:SENIMAN
+Berlaku Hingga
+:SEUMURHIDUP

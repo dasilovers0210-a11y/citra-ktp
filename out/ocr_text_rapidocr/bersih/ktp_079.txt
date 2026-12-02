@@ -1,0 +1,27 @@
+PROVINSIMALUKUUTA
+KOTATIDORE
+NIK
+: 8220047489196342
+Nama
+:BIANCANURROCHMAN
+Tempat/Tgl Lahir
+：BACAN,20-04-1974
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.GATOTSUBROTONO.926
+RT/RW
+：015/058
+Kel/Desa
+：SUKOREJO
+Kecamatan
+:BACAN
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PELAJAR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

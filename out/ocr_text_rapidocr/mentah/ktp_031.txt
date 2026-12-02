@@ -1,0 +1,27 @@
+PROVINSIRIAU
+KOTATANJUNGPINA
+NIK
+1410098715201346
+Nama
+TempatTgl Lahir
+:VINASIHOMBING
+JenisKelamin
+：PEKANBARU,10-09-1987
+Alamat
+:PEREMPUAN
+:JL.SUDIRMANNO.116
+Gol.Darah:AB
+RT/RW
+Kel/Desa
+：057/073
+Kecamatan
+:SUMBER
+Agama
+：TANJUNGPINANG
+Status Perkawinan:CERAI MATI
+:KRISTEN
+Pekerjaan
+Kewarganegaraan :WNI
+:SENIMAN
+Berlaku Hingga
+：SEUMUR HIDUP

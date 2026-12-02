@@ -1,0 +1,27 @@
+PROVINSIPAPUA
+KOTAMANOKWARI
+NIK
+:9103120471100070
+Nama
+:FAHMISARAGIH
+Tempat/Tgl Lahir
+:FAKFAK,03-12-2004
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:O
+Alamat
+:JL.SUDIRMANNO.288
+RT/RW
+：085/077
+Kel/Desa
+：WIROTTEN
+Kecamatan
+：MANOKWARI
+Agama
+:KONGHUCU
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:PETANI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

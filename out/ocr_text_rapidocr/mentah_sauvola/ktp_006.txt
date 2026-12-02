@@ -1,0 +1,26 @@
+PROVINSI JAWA TEN
+KOTA MAGELANG
+:3220109068953540
+NIK
+:PUTU TURNP
+SWEN
+：SALATIGA,20-10-1990
+Gol. Darah : A
+TempatTgl Lahir
+:PEREMPUAN
+Jenis Kelamin
+:JL.GATOT SUBROTO NO.360
+Alamat
+:070/003
+RT/RW
+:SUMBER
+KelDesa
+:TEGAL
+Kecamatan
+:ISLAM
+Agame
+StatusPerkawinan:CERAi HDUP
+:DOKTER
+Pekerjaan
+arganegaraan:WNi
+UR HIDUP

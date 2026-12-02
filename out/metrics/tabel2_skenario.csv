@@ -1,0 +1,8 @@
+﻿No.,Skenario,Masukan OCR
+1,Baseline (grayscale),"Citra terdegradasi dalam grayscale, tanpa prapemrosesan dan tanpa binarisasi"
+2,Grayscale + Otsu,Citra grayscale terdegradasi + binarisasi Otsu
+3,Grayscale + Sauvola,Citra grayscale terdegradasi + binarisasi Sauvola
+4,Prapemrosesan,"Citra hasil prapemrosesan (koreksi pencahayaan, pengurangan bayangan, deskewing), tanpa binarisasi"
+5,Prapemrosesan + Otsu,Citra hasil prapemrosesan + binarisasi Otsu
+6,Prapemrosesan + Sauvola,Citra hasil prapemrosesan + binarisasi Sauvola
+7,Bersih (kontrol),Citra KTP bersih tanpa degradasi (kontrol / batas atas)

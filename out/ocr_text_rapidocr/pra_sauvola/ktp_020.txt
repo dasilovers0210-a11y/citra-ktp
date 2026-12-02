@@ -1,0 +1,27 @@
+PROVINSI BALI
+KOTA SINGARAJA
+NIK
+:5120126187664271
+Nams
+: JAMA TURNP
+Tempat/'Tgt Lahir
+: DENPASAR,20-12-1161
+Jenis Kelamin
+: PEREMPUAN
+Gol. Darah : A
+Alamat
+: J. RASUNA NO. 340
+RT/RW
+: 082/046
+Kel/Desa
+:BANYUWANGI
+Kecarnatan
+:KLUNGKUNG
+Agama
+: HINDU
+Status Perkawinan : BELUM KAWH
+Pekerjaan
+: JURnaLis
+Kewarganegaraan : WNl
+Berlaku Hingga
+:SEUMURHIDUP

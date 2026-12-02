@@ -1,0 +1,8 @@
+﻿Skenario,PSNR (dB),Rata-rata (%),Median (%),Std (%),RapidOCR (%)
+Baseline (grayscale),9.31,63.69,65.33,24.07,27.19
+Grayscale + Otsu,4.1,65.02,65.64,24.48,66.7
+Grayscale + Sauvola,8.02,15.31,13.45,7.2,32.62
+Prapemrosesan,17.45,3.51,2.88,2.51,1.22
+Prapemrosesan + Otsu,12.95,9.6,8.09,4.48,26.55
+Prapemrosesan + Sauvola,13.45,9.65,8.63,4.11,15.86
+Bersih (kontrol),∞,2.85,2.73,1.23,1.18

@@ -1,0 +1,27 @@
+PROVINSLNUSATENGGARA
+KOTA ENDE
+NIK
+:5322039568779658
+Nama
+:SINTARIZKI
+Tempat/Tgl Lahir
+：KUPANG,22-03-1995
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:O
+Alamat
+:JL.RASUNANO.725
+RT/RW
+：004/068
+Kel/Desa
+：SUKOREJO
+Kecamatan
+:KUPANG
+Agama
+:KRISTEN
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:TNIVPOLRI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

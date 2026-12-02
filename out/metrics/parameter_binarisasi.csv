@@ -1,0 +1,3 @@
+﻿Metode,Parameter,Grayscale (rerata ± std),Prapemrosesan (rerata ± std)
+Otsu,ambang global T (dihitung otomatis per citra),172.0 ± 7.8,163.7 ± 10.8
+Sauvola,"jendela 25 x 25, k = 0.20, R = 128; rerata ambang lokal",140.9 ± 9.9,170.6 ± 10.4

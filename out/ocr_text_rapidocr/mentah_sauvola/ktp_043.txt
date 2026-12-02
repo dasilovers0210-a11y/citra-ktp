@@ -1,0 +1,27 @@
+PROVINSI SUMATERAUT
+KOTA TEBING TINGG
+NIK
+:1218126662616003
+Nama
+:CAKRASIREGAR
+Tempat/Tgl Lahir
+:TEBNG TINGGL,18-12-1964
+Jenis Kelamin
+:PEREMPUAN
+Alamat
+Gol. Darah : 0
+:JL.AHMAD YANINO.114
+RT/RW
+：045/056
+KeiDesa
+:WROTTEN
+Kecamatan
+:DELISERDANG
+Agama
+:BUDDHA
+StatusPerkawinan:KAwin
+Pekerjaan
+:PEDAGANG
+Kewarganegaraan:WN!
+Bertaku Hingga
+:SEUMURHIDUP

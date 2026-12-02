@@ -1,0 +1,27 @@
+PROVINSILAMPUNG
+KOTABANDARLAMPU
+NIK
+:1803057098754890
+Nama
+：LUTFHIMANK
+TempatTgi Lahir
+:BANDARLAMPUNG,03-06-1970
+Jenis Kelamin
+Alamat
+:PEREMPUAN
+Gol.Darah :0
+:JL.HRRASUNA NO.587
+RT/RW
+:024/087
+KeivDesa
+:MUMBULSARI
+Kecamatan
+:METRO
+Agama
+:HNDU
+StatusPerkawinan:CERA!MAT!
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan : WNI
+Berlaku Hingga
+:SEUMURHIDUP

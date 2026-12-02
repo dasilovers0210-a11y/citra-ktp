@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTAMATARAM
+NIK
+: 5213108987052566
+Nama
+:ZARAFAUZI
+Tempat/Tgl Lahir
+：BIMA,13-10-1989
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.AHMADYANINO.475
+RT/RW
+：003/077
+Kel/Desa
+：BANYUWANGI
+Kecamatan
+:LOMBOKBARAT
+Agama
+:KRISTEN
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:ARSITEK
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

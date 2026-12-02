@@ -1,0 +1,27 @@
+PROVINSIPAPUA
+KOTAMANOKWARI
+NIK
+:9103039446090562
+Nama
+：ZAINSAPUTRA
+Tempat/Tgl Lahir
+：FAKFAK,03-03-1994
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+：JL.AHMADYANINO.632
+RT/RW
+：010/061
+Kel/Desa
+:BENOWO
+Kecamatan
+：MANOKWARI
+Agama
+:BUDDHA
+StatusPerkawinan:KAWIN
+Pekerjaan
+:SENIMAN
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

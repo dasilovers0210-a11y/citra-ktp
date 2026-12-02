@@ -1,0 +1,53 @@
+{
+    "arch": null,
+    "build": "h4c7d964_0",
+    "build_number": 0,
+    "build_string": "h4c7d964_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__win"
+    ],
+    "extracted_package_dir": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.10.23-h4c7d964_0",
+    "files": [
+        "Library/ssl/cacert.pem",
+        "Library/ssl/cert.pem"
+    ],
+    "fn": "ca-certificates-2026.10.23-h4c7d964_0.conda",
+    "license": "ISC",
+    "link": {
+        "source": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.10.23-h4c7d964_0",
+        "type": 1
+    },
+    "md5": "ea9dc39dcd2815202749c1e5bc2a8973",
+    "name": "ca-certificates",
+    "noarch": "generic",
+    "package_tarball_full_path": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.10.23-h4c7d964_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/ssl/cacert.pem",
+                "path_type": "hardlink",
+                "sha256": "2ef52ad56b4803e264045c915e55c236cbfa045b84b81efefc218a19eb44bd2b",
+                "sha256_in_prefix": "2ef52ad56b4803e264045c915e55c236cbfa045b84b81efefc218a19eb44bd2b",
+                "size_in_bytes": 235863
+            },
+            {
+                "_path": "Library/ssl/cert.pem",
+                "path_type": "hardlink",
+                "sha256": "2ef52ad56b4803e264045c915e55c236cbfa045b84b81efefc218a19eb44bd2b",
+                "sha256_in_prefix": "2ef52ad56b4803e264045c915e55c236cbfa045b84b81efefc218a19eb44bd2b",
+                "size_in_bytes": 235863
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "f1d280d2618de987204102090e83733089c092dc2dd45686fd3dcbe809034f6a",
+    "size": 130423,
+    "subdir": "noarch",
+    "timestamp": 1792772460,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.10.23-h4c7d964_0.conda",
+    "version": "2026.10.23"
+}

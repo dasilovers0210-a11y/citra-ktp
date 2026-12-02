@@ -1,0 +1,27 @@
+PROVINSIJAMBI
+KOTAJAMBI
+NIK
+:1523018733330562
+Nama
+:DEWISINAGA
+Tempat/Tgl Lahir
+：SAROLANGUN,23-01-1987
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+:JL.HRRASUNANO.242
+RT/RW
+：045/032
+Kel/Desa
+：BENOWO
+Kecamatan
+:JAMBI
+Agama
+：KATHOLIK
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

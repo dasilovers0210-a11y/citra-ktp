@@ -1,0 +1,27 @@
+PROVINSIPAPUA
+KOTAJAYAPURA
+NIK
+:9101119396719714
+Nama
+:OSCARRAHMAN
+Tempat/Tgl Lahir
+：FAKFAK,01-11-1993
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.SUDIRMANNO.777
+RT/RW
+：007/022
+Kel/Desa
+：SUKOREJO
+Kecamatan
+:SORONG
+Agama
+:BUDDHA
+StatusPerkawinan:KAWIN
+Pekerjaan
+：MAHASISWA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,27 @@
+PROVINSIGORONTAL
+KOTAGORONTALO
+NIK
+：7517079801980768
+Nama
+:ARYASINAGA
+TempatTgl Lahir
+：TILAMUTA,17-07-1998
+Jenis Kelamin
+Alamat
+:PEREMPUAN
+Gol.Darah:O
+:JL.GATOTSUBROTONO.881
+RT/RW
+：001/069
+Kel/Desa
+:BANYUWANGI
+Kecamatan
+：KWANDINGAN
+Agama
+:ISLAM
+Status Perkawinan:KAWIN
+Pekerjaan
+：DOKTER
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

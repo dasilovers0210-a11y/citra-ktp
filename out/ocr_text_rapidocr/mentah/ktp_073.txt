@@ -1,0 +1,26 @@
+PROVINSISUMATERA
+KOTASOLOK
+1304110287611637
+NIK
+:XENAKHALID
+Nama
+：PADANGPANJANG,04-11-2002
+Gol.Darah:B
+TempatTgl Lahir
+:LAKI-LAKI
+JenisKelamin
+:JL.AHMADYANINO.307
+Alamat
+：074/030
+RT/RW
+:WIROTTEN
+Kel/Desa
+:SOLOK
+Kecamatan
+:HINDU
+Agama
+StatusPerkawinan:CERAIMATI
+:GURU
+Pekerjaan
+varganegaraan:wNI
+MURHIDUP

@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTAENDE
+NIK
+：5322039568779658
+Nama
+:SINTA RIZKI
+Tempat/Tgl Lahir
+:KUPANG.22-03-1995
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:0
+Alamat
+:JL.RASUNA NO.725
+RT/RW
+：004/068
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:KUPANG
+Agama
+:KRISTEN
+Status Perkawinan:CERAIMATI
+Pekerjaan
+:TNVPOLRI
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMUR HIDUP

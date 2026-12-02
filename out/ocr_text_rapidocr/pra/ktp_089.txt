@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTABIMA
+NIK
+：5219056701848275
+Nama
+:ZAINRIZKI
+Tempat/Tgl Lahir
+：MATARAM.19-05-1967
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.RASUNANO.97
+RT/RW
+：020/027
+Kel/Desa
+:SUMBER
+Kecamatan
+：MATARAM
+Agama
+:ISLAM
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+：NELAYAN
+Kewarganegaraan :wNI
+Berlaku Hingga
+:SEUMURHIDUP

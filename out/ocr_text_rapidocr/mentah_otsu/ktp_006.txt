@@ -1,0 +1,24 @@
+PROVINSI JAWA T
+KOTA MAGEL
+:322010906895354
+NIK
+:PUTU TURNP
+Nama
+：SALATIGA,20-10-1990
+Gol. Dar
+TempatTgl Lahir
+:PEREMPUAN
+Jenis Keiumin
+: JL.CATOT SUBROTO NO.360
+Alamat
+:678/063
+RTRW
+:SUMBER
+KelvDesa
+: TEGAL
+Kecamatan
+: BLAM
+Agarsa
+Wnan: CERAHIDUP
+Stntue Perks
+:DOKTER

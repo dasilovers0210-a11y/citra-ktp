@@ -1,0 +1,27 @@
+PROVINSIACEH
+KOTAJANTHO
+NIK
+1130098398497643
+Nama
+TempatTgl Lahir
+:WAWANSITORUS
+JenisKelamin
+：JANTHO,30-09-1983
+Alamat
+:LAKI-LAKI
+：JL.HRRASUNANO.995
+Gol.Darah:AB
+RT/RW
+Kel/Desa
+：098/016
+Kecamatan
+:SUMBER
+Agama
+:SABANG
+StatusPerkawinan:BELUMKAWIN
+:HINDU
+Pekerjaan
+Kewarganegaraan :WNI
+:INSINYUR
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,26 @@
+PROVINSI JAWA BAR
+KOTA BOGO
+NIK
+:3116127265006
+NamHa
+Tempat/Tgi Lahir
+: INTAN SNAGA
+Jenis Koiomin
+:KARAWANG,16-12-1972
+: PEREMPUAN
+Gol.D
+:JL.RASUNA NO.235
+RT/RW
+: 080/093
+KeVDese
+:BANYUWANGI
+Kecamatan
+Agama
+:SUKABUM
+:ISLAM
+StatusPerkawinan:KAwN
+Pekerjaan
+Kewarganegaraar : WNI
+:PEDAGANG
+Berlaku Hingga
+:SEUMURHIDUP

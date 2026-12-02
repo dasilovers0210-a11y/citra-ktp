@@ -1,0 +1,20 @@
+:KUPANG, 02-04-15M4
+JenisKelamin
+:PEREMPVAN
+Alamat
+Gol.D#rah :0
+:JL.HR RASUNA NO.6
+RT/RW
+:082/023
+Kel/Desa
+:SUMBER
+Kecamatan
+:KUPANG
+Agama
+:KRISTEN
+StatusParkawinan:CERAlMAT!
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan :wNt
+Berlaku Hingga
+:SEUMURHIDUP

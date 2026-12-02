@@ -1,0 +1,24 @@
+NIK
+:5120
+Nama
+：JAMAT
+Tempat/Tgl Lahir
+:DENPA
+JenisKelamin
+: PEREI
+Alamat
+:JL.RAS
+RT/RW
+:082/048
+KellDesa
+:BANYU
+Kecamatan
+:KLUNG
+Agama
+:HNDU
+StatusPerkawinan:BELUM
+Pekerjaan
+:JURNAL
+Kewarganegaraan : wN!
+BerlakuHingga
+:SEUMUN

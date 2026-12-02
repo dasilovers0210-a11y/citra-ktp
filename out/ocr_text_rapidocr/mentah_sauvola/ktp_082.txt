@@ -1,0 +1,26 @@
+PROVINSIGORONTA
+KOTA LIMBOTO
+NIK
+:7510068270095228
+NaTa
+TempatTgt Lahir
+:UMARBATUBARA
+Jenis Kelamin
+:CORONTALO,100S-192
+Alamat
+:PEREMPUAN
+: JL.THAMRIN NO.110
+Gol. Darah : A
+RTRW
+KelVDesa
+:029034
+Kecamatan
+:BENOWO
+:GORONTALO
+Status Perkawinan: CERAi HDUP
+:KRISTEN
+Pekerjaan
+Kewarganegaraar : WN!
+：SENMAN
+Berlaku Hingga
+：SEUMURHDUP

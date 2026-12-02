@@ -1,0 +1,27 @@
+PROVINSIJAMBI
+KOTASAROLANGUN
+NIK
+1509086306187785
+Nama
+:SINTA SITORUS
+TempatTgl Lahir
+：JAMBL09-08-1963
+JenisKelamin
+LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.THAMRINNO.66
+RT/RW
+：067/055
+Kel/Desa
+:WIROTTEN
+Kecamatan
+:MUARABULIAN
+Agama
+:BUDDHA
+StatusPerkawinan:KAWIN
+Pekerjaan
+:PENGACARA
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

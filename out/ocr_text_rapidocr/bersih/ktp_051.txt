@@ -1,0 +1,27 @@
+PROVINSISULAWESISELA
+KOTA PALU
+NIK
+: 7317060018964820
+Nama
+:EKOSINAGA
+Tempat/Tgl Lahir
+：MAR0S,17-06-2000
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+：JL.GATOTSUBROTONO.52
+RT/RW
+：048/041
+Kel/Desa
+:SUMBER
+Kecamatan
+:MAROS
+Agama
+:BUDDHA
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

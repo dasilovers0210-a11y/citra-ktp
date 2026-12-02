@@ -1,0 +1,27 @@
+PROVINSIMALUKU
+KOTAAMBON
+NIK
+:8124066347492226
+Nama
+:AHMADHAKIM
+Tempat/Tgl Lahir
+:PIRU,24-06-1963
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:O
+Alamat
+:JL.SUDIRMANNO.983
+RT/RW
+：028/029
+Kel/Desa
+：WIROTTEN
+Kecamatan
+：PIRU
+Agama
+:BUDDHA
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:TNIVPOLRI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

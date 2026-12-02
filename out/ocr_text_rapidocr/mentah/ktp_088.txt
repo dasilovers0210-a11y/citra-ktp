@@ -1,0 +1,27 @@
+PROVINSILAMPUNG
+KOTATULANGBAWAN
+NIK
+：1827069737395073
+Nama
+GITA SIREGAR
+TempatTgl Lahir
+：METRO,27-06-1997
+Jenis Kelamin
+LAKI-LAKI
+Alamat
+Gol.Darah:A
+:JL.RASUNANO.15
+RTIRW
+063/013
+Kel/Desa
+:SUMBER
+Kecamatan
+:METRO
+Agama
+:HINDU
+StatusPerkawinan:CERAlMATI
+Pekerjaan
+:ARSITEK
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

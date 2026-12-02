@@ -1,0 +1,27 @@
+PROVINSIJAMBI
+KOTAMUARABULIAN
+NIK
+:1505018531461666
+Nama
+:BUDITAMBUNAN
+Tempat/Tgl Lahir
+：BUNGO,05-01-1985
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+:JL.AHMADYANINO.428
+RT/RW
+：085/039
+Kel/Desa
+：SUKOREJO
+Kecamatan
+：MUARABULIAN
+Agama
+:KRISTEN
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:PNS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,27 @@
+PROVINSIDIYOGYAKAR
+KOTAGUNUNGKIDUL
+NIK
+:3311038798178290
+Nama
+:HAFIZTURNIP
+Tempat/Tgl Lahir
+：YOGYAKARTA,11-03-1987
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.HRRASUNANO.380
+RT/RW
+：021/050
+Kel/Desa
+:SUMBER
+Kecamatan
+：BANTUL
+Agama
+:BUDDHA
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:PEDAGANG
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

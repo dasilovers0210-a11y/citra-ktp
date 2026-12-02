@@ -1,0 +1,27 @@
+PROVINSLBALI
+KOTAKLUNGKUNG
+NIK
+9099660249604215:
+Nama
+:PANDUHARAHAP
+Tempat/Tgl Lahir
+：SINGARAJA,24-03-1964
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:B
+Alamat
+:JL.THAMRIN NO.494
+RT/RW
+：053/049
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+:DENPASAR
+Agama
+:ISLAM
+StatusPerkawinan:KAWIN
+Pekerjaan
+:DOKTER
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

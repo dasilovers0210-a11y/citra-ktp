@@ -1,0 +1,21 @@
+Jenis Kelamin
+Alamat
+:PEREMPUAN
+JL.GATOT SUBROTONO.52
+Gol. Darah : A
+RT/RW
+：048/041
+Kel/Desa
+:SUMBER
+Kecamatan
+Agama
+:MAROS
+.BUDDHA
+StatusPerkawinan
+Pekcrjaan
+CERAIHIDUP
+Kewarganegaraan
+PENGUSAHA
+Berlaku Hingga
+WNI
+SEUMUR HIDUP

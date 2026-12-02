@@ -1,0 +1,27 @@
+PROVINSISUMATERABA
+KOTASOLOK
+NIK
+：1302066396546807
+Nama
+:TIAPASARIBU
+Tempat/Tgl Lahir
+：PADANGPANJANG,02-06-1963
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:B
+Alamat
+:JL.AHMADYANINO.187
+RT/RW
+：011/007
+Kel/Desa
+:WIROTTEN
+Kecamatan
+:PADANGPANJANG
+Agama
+:KONGHUCU
+StatusPerkawinan:KAWIN
+Pekerjaan
+:PETANI
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

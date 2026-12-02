@@ -1,0 +1,27 @@
+PROVINSIACEH
+KOTALANGSA
+NIK
+1101088748225164
+Nama
+TempatTgl Lahir
+:BIANCASIHOMBING
+Jenis Kelamin
+:LANGSA,01-08-1987
+Alamat
+:LAKI-LAKI
+:JL.THAMRINNO.247
+Gol.Darah:AB
+RT/RW
+Kel/Desa
+：065/054
+Kecamatan
+:SUKOREJO
+Agama
+:LHOKSEUMAWE
+Status Perkawinan:KAWIN
+:ISLAM
+Pekerjaan
+Kewarganegaraan :WNI
+：AKUNTAN
+Berlaku Hingga
+：SEUMURHIDUP

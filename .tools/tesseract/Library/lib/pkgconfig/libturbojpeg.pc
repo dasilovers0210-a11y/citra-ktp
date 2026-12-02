@@ -1,0 +1,11 @@
+prefix=C:/HomeWork/PCD/UAS/.tools/tesseract/Library
+exec_prefix=C:/HomeWork/PCD/UAS/.tools/tesseract/Library
+libdir=C:/HomeWork/PCD/UAS/.tools/tesseract/Library/lib
+includedir=C:/HomeWork/PCD/UAS/.tools/tesseract/Library/include
+
+Name: libturbojpeg
+Description: A SIMD-accelerated JPEG codec that provides the TurboJPEG API
+Version: 3.2.1
+
+Libs: -L${libdir} -lturbojpeg
+Cflags: -I${includedir}

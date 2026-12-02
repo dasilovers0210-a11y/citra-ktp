@@ -1,0 +1,8 @@
+﻿skenario,Tesseract (%),RapidOCR (%),PSNR rata-rata (dB),selisih CER (poin %)
+"Mentah (grayscale, terdegradasi)",63.69,27.19,9.698862005571662,-36.5
+Mentah + Otsu,65.02,66.7,4.359181186178811,1.68
+Mentah + Sauvola,15.31,32.62,8.90560124717223,17.31
+Prapemrosesan (grayscale),3.51,1.22,17.51572493992356,-2.29
+Pra-pemrosesan + Otsu,9.6,26.55,13.659894967553102,16.95
+Pra-pemrosesan + Sauvola,9.65,15.86,14.205510072024017,6.21
+Bersih (kontrol),2.85,1.18,inf,-1.67

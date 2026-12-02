@@ -1,0 +1,3 @@
+﻿Kondisi,CER Otsu (%),CER Sauvola (%),Selisih CER (poin),p-value CER,CER lebih rendah,PSNR Otsu (dB),PSNR Sauvola (dB),Selisih PSNR (dB),p-value PSNR,PSNR lebih tinggi
+Grayscale (tanpa prapemrosesan),65.02,15.31,-49.71,5.11e-18,Sauvola,4.1,8.02,3.92,3.9e-18,Sauvola
+Setelah prapemrosesan,9.6,9.65,0.05,0.447,Otsu,12.95,13.45,0.5,7.79e-12,Sauvola

@@ -1,0 +1,27 @@
+PROVINSI
+KOTA NA
+NIK
+:810905040220
+Nama
+:CTTRAKUSUMA
+Tempat/Tgl Lahir
+:TUAL,09-06-2004
+Jenis Kelamin
+:LAKHLAK!
+Alamat
+Gol. D
+: JL.THAMRIN NO.979
+RT/RW
+090600:
+Kel/Desa
+:MUMBULSARI
+Kecamatan
+:MASOHI
+Agama
+:KRSTEN
+StatusPerkawinan:KAwN
+Pekerjaan
+:PELAJAR
+Kewarganegaraan : wN!
+Beriaku Hingga
+:SEUMUR HIDUP

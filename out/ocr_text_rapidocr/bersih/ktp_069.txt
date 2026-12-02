@@ -1,0 +1,27 @@
+PROVINSIGORONTAL
+KOTATILAMUTA
+NIK
+:7512098748598175
+Nama
+:RAKANUGROHO
+Tempat/Tgl Lahir
+：TILAMUTA,12-09-1987
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:0
+Alamat
+:JL.SUDIRMANNO.298
+RT/RW
+：055/080
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+:SUWAWA
+Agama
+:HINDU
+StatusPerkawinan:KAWIN
+Pekerjaan
+:PELAJAR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

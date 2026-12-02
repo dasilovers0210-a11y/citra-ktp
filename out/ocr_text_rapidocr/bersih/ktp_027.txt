@@ -1,0 +1,27 @@
+PROVINSIPAPUA
+KOTAMERAUKE
+NIK
+:9112078337536298
+Nama
+:OSCARKHALID
+Tempat/Tgl Lahir
+：FAKFAK,12-07-1983
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.GATOTSUBROTONO.282
+RT/RW
+：002/053
+Kel/Desa
+：BENOWO
+Kecamatan
+：MANOKWARI
+Agama
+:KONGHUCU
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:INSINYUR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

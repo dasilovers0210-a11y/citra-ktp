@@ -1,0 +1,27 @@
+PROVINSI BALI
+KOTA SINGARAJA
+NIK
+:5101108122703151
+Nama
+TempatTg! Lahir
+:STTURNP
+Jenis Kelamin
+：BADUNG,01-10-1981
+Alamat
+:PEREMPUAN
+:JL.AHMADYANINO.285
+Gol.Darah :B
+RT/RW
+Ket/Desa
+：071/031
+Kecamatan
+:SUMBER
+Agama
+:KLUNGKUNG
+Status Perkawinan:CERAIHDUP
+:BUDDHA
+Pekerjaan
+Kewarganegaraan : WNI
+:DOKTER
+Bertaku Hingga
+:SEUMURHIDUP

@@ -1,0 +1,27 @@
+PROVINSISULAWESISELA
+KOTA MAROS
+NIK
+7327117819816837
+Nama
+：TIKA SIAHAAN
+Tempat/Tgl Lahir
+:PAREPARE.27-11-1978
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:AB
+Alamat
+:JL.HRRASUNA NO.484
+RT/RW
+：041/082
+Kel/Desa
+:MUMBULSARI
+Kecamatan
+:PAREPARE
+Agama
+:ISLAM
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

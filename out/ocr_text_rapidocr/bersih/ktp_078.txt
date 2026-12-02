@@ -1,0 +1,27 @@
+PROVINSIJAWATIMUE
+KOTASIDOARJO
+NIK
+:3410116027421814
+Nama
+:HENDRASIHALOHO
+Tempat/Tgl Lahir
+：GRESIK,10-11-1960
+Jenis Kelamin
+:LAKI-LAKI
+Gol.Darah:A
+Alamat
+:JL.SUDIRMANNO.240
+RT/RW
+：045/080
+Kel/Desa
+：SUMBER
+Kecamatan
+:SURABAYA
+Agama
+:BUDDHA
+StatusPerkawinan:CERAIHIDUP
+Pekerjaan
+:PEDAGANG
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

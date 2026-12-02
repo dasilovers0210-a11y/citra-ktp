@@ -1,0 +1,26 @@
+PROVINSIJAWATEN
+KOTAMAGELANG
+：3220109068953540
+NIK
+:PUTUTURNIP
+Nama
+：SALATIGA,20-10-1990
+Gol.Darah:A
+Tempat/Tgl Lahir
+:PEREMPUAN
+JenisKelamin
+:JL.GATOTSUBROTONO.360
+Alamat
+：078/003
+RT/RW
+:SUMBER
+Kel/Desa
+:TEGAL
+Kecamatan
+:ISLAM
+Agama
+StatusPerkawinan:CERAIHIDUP
+:DOKTER
+Pekerjaan
+Kewarganegaraan:WNI
+MURHIDUP

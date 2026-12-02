@@ -1,0 +1,8 @@
+﻿skenario,CER rata-rata (%),median (%),std (%),min (%),maks (%),n
+Mentah (terdegradasi),63.69,65.33,24.07,11.65,100.0,100
+Mentah + Otsu,65.02,65.64,24.48,13.91,100.0,100
+Mentah + Sauvola,15.31,13.45,7.2,4.01,38.35,100
+Prapemrosesan,3.51,2.88,2.51,1.04,15.49,100
+Prapemrosesan + Otsu,9.6,8.09,4.48,3.01,21.07,100
+Prapemrosesan + Sauvola,9.65,8.63,4.11,3.82,26.1,100
+Bersih (kontrol),2.85,2.73,1.23,0.37,7.95,100

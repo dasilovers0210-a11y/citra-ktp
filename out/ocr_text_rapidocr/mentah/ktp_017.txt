@@ -1,0 +1,27 @@
+PROVINSIJAWABAR
+KOTABOGOR
+NIK
+：3116127265006408
+Nama
+Tempat/Tgl Lahir
+：INTANSINAGA
+JenisKelamin
+：KARAWANG,16-12-1972
+Alamat
+:PEREMPUAN
+Gol.Darah:A
+:JL.RASUNANO.235
+RT/RW
+：080/093
+Kel/Desa
+:BANYUWANGI
+Kecamatan
+Agama
+：SUKABUMI
+:ISLAM
+StatusPerkawinan:KAWIN
+Pekerjaan
+Kewarganegaraan:WNI
+:PEDAGANG
+Berlaku Hingga
+:SEUMURHIDUP

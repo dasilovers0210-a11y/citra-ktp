@@ -1,0 +1,27 @@
+PROVINSILAMPUNG
+KOTABANDARLAMPU
+NIK
+：1803057098754890
+Nama
+：LUTFHIMANIK
+Tempat/Tgl Lahir
+：BANDARLAMPUNG,03-05-1970
+JenisKelamin
+:PEREMPUAN
+Alamat
+Gol.Darah:O
+:JL.HRRASUNANO.587
+RT/RW
+：024/087
+Kel/Desa
+:MUMBULSARI
+Kecamatan
+:METRO
+Agama
+：HINDU
+Status Perkawinan:CERAI MATI
+Pekerjaan
+：PENGUSAHA
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

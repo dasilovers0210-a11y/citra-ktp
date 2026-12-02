@@ -1,0 +1,27 @@
+PROVINSIJAWABARA
+KOTABOGOR
+NIK
+：3116127265006408
+Nama
+：INTAN SINAGA
+Tempat/Tgl Lahir
+：KARAWANG,16-12-1972
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:A
+Alamat
+:JL.RASUNANO.235
+RT/RW
+：080/093
+Kel/Desa
+：BANYUWANGI
+Kecamatan
+：SUKABUMI
+Agama
+:ISLAM
+StatusPerkawinan:KAWIN
+Pekerjaan
+:PEDAGANG
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

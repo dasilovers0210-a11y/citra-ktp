@@ -1,0 +1,27 @@
+PROVINSI PAPUA
+KOTA MANOKWARI
+NIK
+:9103120471100070
+Nama
+: faHM SaraGH
+Ternpat/Tgt Lahir
+: FAKFAK,03-12-2004
+Jenis Kelamin
+:LAKHLAKI
+Gol.Darah:0
+Alamat
+:JL.SUDRMAN NO.288
+RT/RW
+: 085/077
+KelDesa
+:WROTTEN
+Kecamatan
+:MANOKWARI
+Agama
+:KONGHUCU
+Status Perkawtnanl: BELUM KAWN
+Pekerjaan
+:PETANI
+Kewarganegaraar : WNI
+Bertaku Hingga
+:SEUNUR HIDUP

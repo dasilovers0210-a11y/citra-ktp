@@ -1,0 +1,27 @@
+PROVINSISULAWESISELA
+KOTA PALU
+NIK
+:7330018925400581
+Nama
+:ADIPASARIBU
+Tempat/Tgl Lahir
+:MAR0S,30-01-1989
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.RASUNANO.212
+RT/RW
+：064/010
+Kel/Desa
+:SUMBER
+Kecamatan
+：GOWA
+Agama
+：KATHOLIK
+StatusPerkawinan:CERAIMATI
+Pekerjaan
+:JURNALIS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

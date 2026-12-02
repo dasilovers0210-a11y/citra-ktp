@@ -1,0 +1,26 @@
+PROVINSI SULAWESI TENGG
+KOTA MUNA
+NIK
+:7410026517439055
+Nama
+:NTANSARAGH
+TempatTgl Lahir
+：MUNA,10-02-1966
+Gol.Darah:0
+Jenis Kelamin
+:PEREMPUAN
+:JL.RASUNA NO.216
+RT/RW
+：005/012
+Kel/Dess
+:MUMBULSARI
+Kecamatan
+:KENDARI
+Agamia
+:KONGHUCU
+StatusPerkawinan:BELUM KAWN
+Pakerjaan
+:DOSEN
+Kewarganegaraan : WN1
+Bariaku Hingga
+:SEUMURHIDUP

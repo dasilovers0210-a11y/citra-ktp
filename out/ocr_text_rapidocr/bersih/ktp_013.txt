@@ -1,0 +1,27 @@
+PROVINSIPAPUABARA
+KOTASORONG
+NIK
+: 9408068491178642
+Nama
+:LINA DALIMUNTHE
+Tempat/Tgl Lahir
+:FAKFAK,08-06-1984
+Jenis Kelamin
+:PEREMPUAN
+Gol.Darah:AB
+Alamat
+:JL.HRRASUNA NO.416
+RT/RW
+：040/076
+Kel/Desa
+：SUMBER
+Kecamatan
+:KAIMANA
+Agama
+:HINDU
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:JURNALIS
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

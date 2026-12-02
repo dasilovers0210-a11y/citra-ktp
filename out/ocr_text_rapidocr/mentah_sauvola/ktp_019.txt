@@ -1,0 +1,26 @@
+PROVINSI LAMPUNG
+KOTALAMPUNG TENGAI
+:1824126943721496
+NIK
+:LUTFHIEFFENDI
+Nama
+Tempat/Tgi Lahir
+:LAMPUNGSELATAN,24-12-1969
+Gol.Darah:A
+:PEREMPUAN
+Janis Kelamin
+:JL.RASUNA NO.160
+Alamat
+RT/RW
+:044/030
+Koi/Desa
+:WROTTEN
+Kecamatan
+:METRO
+:ISLAM
+Agama
+StatusPerkawinan:CERAiHiDUP
+:MAHASSWA
+Pekerjaan
+Kewarganegaraan :wNi
+:SEUMURHDUP

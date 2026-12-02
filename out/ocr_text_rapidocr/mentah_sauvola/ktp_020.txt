@@ -1,0 +1,27 @@
+PROVINSI BALI
+KOTASINGARAJA
+NIK
+:5120126187664271
+Narrua
+: JAMA TURNIP
+Tempat/Tgl Lahir
+：DENPASAR,20-12-1961
+Gol.Darah :A
+Jenis Kelamin
+:PEREMPUAN
+Alamat
+:JL.RASUNA NO.340
+RTIRW
+：082/046
+Kel/Desa
+:BANYUWANGI
+Kecamatan
+:KLUNGKUNG
+Agama
+:HINDU
+StatusPerkawinan:BELUM KAwIN
+Pekerjaan
+:JURNALIS
+Kewarganegaraan : wNl
+Berlaku Hingga
+:SEUMURHIDUP

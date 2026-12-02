@@ -1,0 +1,8 @@
+﻿skenario,NIK tepat (%),Tanggal lahir tepat (%),RT/RW tepat (%)
+Mentah (terdegradasi),0.0,24.0,15.0
+Mentah + Otsu,0.0,8.0,2.0
+Mentah + Sauvola,0.0,13.0,9.0
+Prapemrosesan,7.0,92.0,49.0
+Prapemrosesan + Otsu,1.0,24.0,10.0
+Prapemrosesan + Sauvola,1.0,17.0,15.0
+Bersih (kontrol),2.0,100.0,91.0

@@ -1,0 +1,27 @@
+PROVINSIRIAU
+KOTASIAK
+NIK
+：3415027649650540
+Nama
+:CITRAHIDAYAT
+Tempat/Tgl Lahir
+:SIAK,15-02-1976
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:B
+Alamat
+:JL.RASUNANO.381
+RT/RW
+：043/013
+Kel/Desa
+：BANYUWANGI
+Kecamatan
+：BATAM
+Agama
+:HINDU
+Status Perkawinan:KAwIN
+Pekerjaan
+:TNVPOLRI
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

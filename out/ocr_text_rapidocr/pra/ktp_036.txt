@@ -1,0 +1,27 @@
+PROVINSIBALI
+KOTASINGARAJA
+NIK
+5101108122703151
+Nama
+:SITITURNIP
+Tempat/Tgl Lahir
+：BADUNG.01-10-1981
+JenisKelamin
+:PEREMPUAN
+Gol.Darah:B
+Alamat
+:JL.AHMADYANINO.285
+RT/RW
+：071/031
+Kel/Desa
+:SUMBER
+Kecamatan
+:KLUNGKUNG
+Agama
+：BUDDHA
+Status Perkawinan:CERAIHIDUP
+Pekerjaan
+:DOKTER
+Kewarganegaraan :WNI
+Berlaku Hingga
+:SEUMURHIDUP

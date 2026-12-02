@@ -1,0 +1,25 @@
+PROVINSI SUMATERA SELA
+KOTA LUBUKLINGGAU
+NIK
+:1626068217647316
+:BUDINAPITUPULU
+Tempat'Tgl Lahir
+:PALEMBANG,24-04-19$2
+Gol. Dah :A
+Jenis Kelamin
+: LAKHLAKI
+Alamat
+:JNL.RASUNA NO.49
+RTRW
+:059014
+KelDesa
+:MUMBULSAR1
+Kecamatan
+:PRABUMULN
+:KONGHUCU
+Status Perkawinan: CERA! MAT1
+Utrihayjadi
+:DOKTER
+Kewarganegaraan : wnt
+BeriakuHinggi
+:SEUMUR HOUP

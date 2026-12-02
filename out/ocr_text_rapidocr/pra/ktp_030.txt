@@ -1,0 +1,27 @@
+PROVINSIMALUKU
+KOTANAMLEA
+NIK
+：8109050402206926
+Nama
+:CITRAKUSUMA
+Tempat/Tgl Lahir
+：TUAL,09-05-2004
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:O
+Alamat
+:JL.THAMRINNO.979
+RT/RW
+：039/040
+Kel/Desa
+：MUMBULSARI
+Kecamatan
+:MASOHI
+Agama
+:KRISTEN
+StatusPerkawinan:KAwIN
+Pekerjaan
+:PELAJAR
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

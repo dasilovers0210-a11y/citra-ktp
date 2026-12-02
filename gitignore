@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Tesseract portabel & alat lokal (besar, instal terpisah)
+.tools/
+
+# Cache Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor & OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Citra hasil prapemrosesan (700+ file, bisa dibuat ulang dari notebook)
+preprocessed/
+
+# Berkas besar / sementara
+*.zip
+*.rar
+*.log

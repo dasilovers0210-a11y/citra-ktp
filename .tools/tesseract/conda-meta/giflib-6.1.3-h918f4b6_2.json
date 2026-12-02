@@ -1,0 +1,222 @@
+{
+    "arch": "x86_64",
+    "build": "h918f4b6_2",
+    "build_number": 2,
+    "build_string": "h918f4b6_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208",
+        "ucrt >=10.0.20348.0"
+    ],
+    "extracted_package_dir": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\giflib-6.1.3-h918f4b6_2",
+    "files": [
+        "Library/bin/gif-7.dll",
+        "Library/bin/gif2rgb.exe",
+        "Library/bin/gifbuild.exe",
+        "Library/bin/gifclrmp.exe",
+        "Library/bin/giffix.exe",
+        "Library/bin/giftext.exe",
+        "Library/bin/giftool.exe",
+        "Library/include/gif_lib.h",
+        "Library/lib/gif.lib",
+        "Library/share/man/man1/gif2rgb.1",
+        "Library/share/man/man1/gifbg.1",
+        "Library/share/man/man1/gifbuild.1",
+        "Library/share/man/man1/gifclrmp.1",
+        "Library/share/man/man1/gifcolor.1",
+        "Library/share/man/man1/gifecho.1",
+        "Library/share/man/man1/giffilter.1",
+        "Library/share/man/man1/giffix.1",
+        "Library/share/man/man1/gifhisto.1",
+        "Library/share/man/man1/gifinto.1",
+        "Library/share/man/man1/gifsponge.1",
+        "Library/share/man/man1/giftext.1",
+        "Library/share/man/man1/giftool.1",
+        "Library/share/man/man1/gifwedge.1"
+    ],
+    "fn": "giflib-6.1.3-h918f4b6_2.conda",
+    "license": "MIT",
+    "link": {
+        "source": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\giflib-6.1.3-h918f4b6_2",
+        "type": 1
+    },
+    "md5": "7beb20b1028c32b4ab0cd9f3fc513a83",
+    "name": "giflib",
+    "package_tarball_full_path": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\giflib-6.1.3-h918f4b6_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/gif-7.dll",
+                "path_type": "hardlink",
+                "sha256": "7c52dccd314fed907cdbb7b0e7f8ab611c5feb973b1bc8f706ef682dd0810908",
+                "sha256_in_prefix": "7c52dccd314fed907cdbb7b0e7f8ab611c5feb973b1bc8f706ef682dd0810908",
+                "size_in_bytes": 48128
+            },
+            {
+                "_path": "Library/bin/gif2rgb.exe",
+                "path_type": "hardlink",
+                "sha256": "6d4ac63310aaa4c705335f5028c9220f67b98362fd6e8c1257879e41ebf7a364",
+                "sha256_in_prefix": "6d4ac63310aaa4c705335f5028c9220f67b98362fd6e8c1257879e41ebf7a364",
+                "size_in_bytes": 18944
+            },
+            {
+                "_path": "Library/bin/gifbuild.exe",
+                "path_type": "hardlink",
+                "sha256": "c9f808f2fb5e44f530cd60591ef972eac37b809c322bb518fc7976c3363c80b1",
+                "sha256_in_prefix": "c9f808f2fb5e44f530cd60591ef972eac37b809c322bb518fc7976c3363c80b1",
+                "size_in_bytes": 25600
+            },
+            {
+                "_path": "Library/bin/gifclrmp.exe",
+                "path_type": "hardlink",
+                "sha256": "9ad5fd29c80a54870af063f0f718e9dcc5ef515f138d176eeafff5668ca68d5f",
+                "sha256_in_prefix": "9ad5fd29c80a54870af063f0f718e9dcc5ef515f138d176eeafff5668ca68d5f",
+                "size_in_bytes": 16384
+            },
+            {
+                "_path": "Library/bin/giffix.exe",
+                "path_type": "hardlink",
+                "sha256": "31aa5b125df7ade5e4a1b02efadf1b361cc0539e4ae6475abfa5cb0294038f4d",
+                "sha256_in_prefix": "31aa5b125df7ade5e4a1b02efadf1b361cc0539e4ae6475abfa5cb0294038f4d",
+                "size_in_bytes": 13312
+            },
+            {
+                "_path": "Library/bin/giftext.exe",
+                "path_type": "hardlink",
+                "sha256": "614f203b80d7cc4b5e5ab04dd12090b57f363a7ffeba53783ded627b54c061fa",
+                "sha256_in_prefix": "614f203b80d7cc4b5e5ab04dd12090b57f363a7ffeba53783ded627b54c061fa",
+                "size_in_bytes": 17920
+            },
+            {
+                "_path": "Library/bin/giftool.exe",
+                "path_type": "hardlink",
+                "sha256": "b6c36ea07228db9052a0a90c4477df95db6edd1e25716fcb2a0bce7ef7257fa1",
+                "sha256_in_prefix": "b6c36ea07228db9052a0a90c4477df95db6edd1e25716fcb2a0bce7ef7257fa1",
+                "size_in_bytes": 19456
+            },
+            {
+                "_path": "Library/include/gif_lib.h",
+                "path_type": "hardlink",
+                "sha256": "4e6fc29ef05e4556fe3354943d5bad1374b04fffd0e8353fb066f95c594d426a",
+                "sha256_in_prefix": "4e6fc29ef05e4556fe3354943d5bad1374b04fffd0e8353fb066f95c594d426a",
+                "size_in_bytes": 12804
+            },
+            {
+                "_path": "Library/lib/gif.lib",
+                "path_type": "hardlink",
+                "sha256": "8e07952c75be7e7a7afae9ce158a3d872047534004159bca7670fdb0ca7b2b58",
+                "sha256_in_prefix": "8e07952c75be7e7a7afae9ce158a3d872047534004159bca7670fdb0ca7b2b58",
+                "size_in_bytes": 16464
+            },
+            {
+                "_path": "Library/share/man/man1/gif2rgb.1",
+                "path_type": "hardlink",
+                "sha256": "7ff67131003b280479380ebd2593041367c8f3b06ce3365608ec699918fb5c56",
+                "sha256_in_prefix": "7ff67131003b280479380ebd2593041367c8f3b06ce3365608ec699918fb5c56",
+                "size_in_bytes": 2825
+            },
+            {
+                "_path": "Library/share/man/man1/gifbg.1",
+                "path_type": "hardlink",
+                "sha256": "440d559612e4867a3a6f6b816996ec1aafe53dc3009444c6f97ceb1b8b29d906",
+                "sha256_in_prefix": "440d559612e4867a3a6f6b816996ec1aafe53dc3009444c6f97ceb1b8b29d906",
+                "size_in_bytes": 3239
+            },
+            {
+                "_path": "Library/share/man/man1/gifbuild.1",
+                "path_type": "hardlink",
+                "sha256": "836973ed7a0e165450ecc90e191f5fdac163dc8fd72833820557a1d8565d0ee4",
+                "sha256_in_prefix": "836973ed7a0e165450ecc90e191f5fdac163dc8fd72833820557a1d8565d0ee4",
+                "size_in_bytes": 7359
+            },
+            {
+                "_path": "Library/share/man/man1/gifclrmp.1",
+                "path_type": "hardlink",
+                "sha256": "2314c4d16b6352a9c5b22d4d22f8e7a7d19387ba318ed8ba8d5b0e84d39e5771",
+                "sha256_in_prefix": "2314c4d16b6352a9c5b22d4d22f8e7a7d19387ba318ed8ba8d5b0e84d39e5771",
+                "size_in_bytes": 2941
+            },
+            {
+                "_path": "Library/share/man/man1/gifcolor.1",
+                "path_type": "hardlink",
+                "sha256": "58accdfbfe4f812f9ca343fc22ef14d032521527a4ae8976ec5ae02136ab1e72",
+                "sha256_in_prefix": "58accdfbfe4f812f9ca343fc22ef14d032521527a4ae8976ec5ae02136ab1e72",
+                "size_in_bytes": 2374
+            },
+            {
+                "_path": "Library/share/man/man1/gifecho.1",
+                "path_type": "hardlink",
+                "sha256": "385bb525e4564f79081c6e49d7b27592db62cbd61749850a31bb94b2836b0656",
+                "sha256_in_prefix": "385bb525e4564f79081c6e49d7b27592db62cbd61749850a31bb94b2836b0656",
+                "size_in_bytes": 3274
+            },
+            {
+                "_path": "Library/share/man/man1/giffilter.1",
+                "path_type": "hardlink",
+                "sha256": "95d0d1b0a1e6044e46b6a023bc4db405d7fb00656ef543a4bddd5613f6754cce",
+                "sha256_in_prefix": "95d0d1b0a1e6044e46b6a023bc4db405d7fb00656ef543a4bddd5613f6754cce",
+                "size_in_bytes": 1726
+            },
+            {
+                "_path": "Library/share/man/man1/giffix.1",
+                "path_type": "hardlink",
+                "sha256": "e85c220524bc8baa270e3d7766bd651f7bcdc536a2f6a29a432f86d1f81a2c69",
+                "sha256_in_prefix": "e85c220524bc8baa270e3d7766bd651f7bcdc536a2f6a29a432f86d1f81a2c69",
+                "size_in_bytes": 1883
+            },
+            {
+                "_path": "Library/share/man/man1/gifhisto.1",
+                "path_type": "hardlink",
+                "sha256": "976da1f2c21837c9141ba22921c8e27990be539f040292c67a92eff5484c896a",
+                "sha256_in_prefix": "976da1f2c21837c9141ba22921c8e27990be539f040292c67a92eff5484c896a",
+                "size_in_bytes": 2947
+            },
+            {
+                "_path": "Library/share/man/man1/gifinto.1",
+                "path_type": "hardlink",
+                "sha256": "ae2f2ffe11a3705d4e3d279cb136b870e23720da389c5038f3715493d9122402",
+                "sha256_in_prefix": "ae2f2ffe11a3705d4e3d279cb136b870e23720da389c5038f3715493d9122402",
+                "size_in_bytes": 2357
+            },
+            {
+                "_path": "Library/share/man/man1/gifsponge.1",
+                "path_type": "hardlink",
+                "sha256": "b9411c1f02d8cfa575ece802a8b02266203393c20ba7a79be99a493e03b194c3",
+                "sha256_in_prefix": "b9411c1f02d8cfa575ece802a8b02266203393c20ba7a79be99a493e03b194c3",
+                "size_in_bytes": 1670
+            },
+            {
+                "_path": "Library/share/man/man1/giftext.1",
+                "path_type": "hardlink",
+                "sha256": "814647a4b07ec5e76991c8bfd06732808401bde1b2745002a4bd9d31da3589b2",
+                "sha256_in_prefix": "814647a4b07ec5e76991c8bfd06732808401bde1b2745002a4bd9d31da3589b2",
+                "size_in_bytes": 2583
+            },
+            {
+                "_path": "Library/share/man/man1/giftool.1",
+                "path_type": "hardlink",
+                "sha256": "c94c96fa23df7d8a5a89f255a629878f8c5c164d488447ad345e464a1af1dc9a",
+                "sha256_in_prefix": "c94c96fa23df7d8a5a89f255a629878f8c5c164d488447ad345e464a1af1dc9a",
+                "size_in_bytes": 5227
+            },
+            {
+                "_path": "Library/share/man/man1/gifwedge.1",
+                "path_type": "hardlink",
+                "sha256": "9c0bc6d123d123e724b5454d5cb23d5c5c35e23a9bcb51c67adcebac9adb9049",
+                "sha256_in_prefix": "9c0bc6d123d123e724b5454d5cb23d5c5c35e23a9bcb51c67adcebac9adb9049",
+                "size_in_bytes": 2144
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "a1568e6b67ba46c96be71e071b527450ea3b229e60f636133d3cba8018f1ac03",
+    "size": 84346,
+    "subdir": "win-64",
+    "timestamp": 1788948671,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/giflib-6.1.3-h918f4b6_2.conda",
+    "version": "6.1.3"
+}

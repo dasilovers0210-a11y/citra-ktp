@@ -1,0 +1,27 @@
+PROVINSINUSATENGGARA
+KOTAENDE
+NIK
+：5324067306385416
+Nama
+:CITRAHARAHAP
+TempatTgl Lahir
+:FLORES.24-06-1973
+Jenis Kelamin
+PEREMPUAN
+Gol.Darah:B
+Alamat
+：JL.SUDIRMAN NO.131
+RT/RW
+：020/097
+Kel/Desa
+:SUKOREJO
+Kecamatan
+:SUMBAWA BESAR
+Agama
+:KRISTEN
+Status Perkawinan:KAWIN
+Pekerjaan
+:PENGUSAHA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP

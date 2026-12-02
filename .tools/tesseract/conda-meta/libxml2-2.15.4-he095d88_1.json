@@ -1,0 +1,60 @@
+{
+    "arch": "x86_64",
+    "build": "he095d88_1",
+    "build_number": 1,
+    "build_string": "he095d88_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "icu >=78.3,<79.0a0",
+        "libiconv >=1.18,<2.0a0",
+        "liblzma >=5.8.3,<6.0a0",
+        "libxml2-16 2.15.4 h3cfd58e_1",
+        "libzlib >=1.3.2,<2.0a0",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-2.15.4-he095d88_1",
+    "files": [
+        "Library/bin/xmlcatalog.exe",
+        "Library/bin/xmllint.exe"
+    ],
+    "fn": "libxml2-2.15.4-he095d88_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-2.15.4-he095d88_1",
+        "type": 1
+    },
+    "md5": "babe0e64f176114f880f366eba9094af",
+    "name": "libxml2",
+    "package_tarball_full_path": "C:\\Users\\MCP\\AppData\\Roaming\\mamba\\pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libxml2-2.15.4-he095d88_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/xmlcatalog.exe",
+                "path_type": "hardlink",
+                "sha256": "34f14f09226076d126be0ea626d519ceebfe36fc5baaa47bec3a819f255680a9",
+                "sha256_in_prefix": "34f14f09226076d126be0ea626d519ceebfe36fc5baaa47bec3a819f255680a9",
+                "size_in_bytes": 20480
+            },
+            {
+                "_path": "Library/bin/xmllint.exe",
+                "path_type": "hardlink",
+                "sha256": "bfafa78ddf2f1e9d907443a59eb7d757825035efc88551708e597ba1b7d79c9f",
+                "sha256_in_prefix": "bfafa78ddf2f1e9d907443a59eb7d757825035efc88551708e597ba1b7d79c9f",
+                "size_in_bytes": 66560
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "81e8cace5c3cb62c4125882b4a6df33ab48c16349231d8ea5008bbe0ee93c10f",
+    "size": 43629,
+    "subdir": "win-64",
+    "timestamp": 1791465677,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/libxml2-2.15.4-he095d88_1.conda",
+    "version": "2.15.4"
+}

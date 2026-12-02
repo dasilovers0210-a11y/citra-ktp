@@ -1,0 +1,27 @@
+PROVINSISUMATERABA
+KOTAPADANG
+NIK
+1305026132186343
+Nama
+:VINASUSANTO
+Tempat/Tgl Lahir
+：SAWAHLUNTO,05-02-1961
+JenisKelamin
+:LAKI-LAKI
+Gol.Darah:O
+Alamat
+:JL.THAMRINNO.418
+RT/RW
+：046/071
+Kel/Desa
+:SUMBER
+Kecamatan
+:SOLOK
+Agama
+:ISLAM
+StatusPerkawinan:BELUMKAWIN
+Pekerjaan
+:WIRASWASTA
+Kewarganegaraan:WNI
+Berlaku Hingga
+:SEUMURHIDUP
