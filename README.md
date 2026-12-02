@@ -76,8 +76,8 @@ jupyter
 
 1. **Clone repositori**
    ```bash
-   git clone https://github.com/USERNAME/NAMA-REPO.git
-   cd NAMA-REPO
+   git clone https://github.com/dasilovers0210-a11y/citra-ktp.git
+   cd citra-ktp
    ```
 2. **Buat virtual environment dan pasang paket**
    ```bash
